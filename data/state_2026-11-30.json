@@ -1,0 +1,805 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-11-30 18:46:01 IST",
+  "updated_at_epoch": 1796044561,
+  "session_date": "2026-11-30",
+  "feed_backend": "cloud",
+  "is_market_live": false,
+  "market_holiday": false,
+  "available_dates": [
+    "2026-11-30"
+  ],
+  "default_chart_symbol": "RSST",
+  "macro_snapshot": {
+    "latest_eod_date": "2026-11-30",
+    "nifty_tri_date": "2026-11-30",
+    "nifty_tri_close": 31685.63,
+    "nifty_tri_ret": 0.021219,
+    "vix_lag1": 16.55,
+    "rf_ann_pct": 5.61,
+    "goldbees_prev_close": 103.78
+  },
+  "nifty_live": {
+    "date": "2026-11-30",
+    "price": 25971.55,
+    "prev_close": 25607.2,
+    "open": 25765.95,
+    "day_ret": 0.014228,
+    "open_to_now_ret": 0.00798,
+    "as_of_time": "15:30",
+    "source": "LIVE_5M"
+  },
+  "data_freshness": {
+    "latest_eod_date": "2026-11-30",
+    "eod_lag_days": 0,
+    "usdinr_rate": 92.32,
+    "usdinr_date": "2026-11-30",
+    "lrs_quote_dates": {
+      "RSST": "2026-11-27",
+      "GDE": "2026-11-27",
+      "DBMF_UCITS": "2026-11-30"
+    },
+    "next_window": null
+  },
+  "evaluated_windows": [
+    "engine_1:OPEN_0920",
+    "engine_1:EOD_1515",
+    "engine_2:EOD_1515",
+    "engine_1:EOD_CLOSE_1830",
+    "engine_2:EOD_CLOSE_1830"
+  ],
+  "missed_windows": {},
+  "schedule_status": [
+    {
+      "window_id": "engine_1:OPEN_0920",
+      "short_window_id": "OPEN_0920",
+      "strategy_id": "engine_1",
+      "scheduled_time": "09:20",
+      "deadline_time": "09:35:00",
+      "action": "REBALANCE",
+      "label": "Scheduled Evaluation",
+      "mandatory": true,
+      "status": "EVALUATED",
+      "detail": "Evaluated within window"
+    },
+    {
+      "window_id": "engine_1:EOD_1515",
+      "short_window_id": "EOD_1515",
+      "strategy_id": "engine_1",
+      "scheduled_time": "15:15",
+      "deadline_time": "15:30:00",
+      "action": "MTM",
+      "label": "Scheduled Evaluation",
+      "mandatory": false,
+      "status": "EVALUATED",
+      "detail": "Evaluated within window"
+    },
+    {
+      "window_id": "engine_2:EOD_1515",
+      "short_window_id": "EOD_1515",
+      "strategy_id": "engine_2",
+      "scheduled_time": "15:15",
+      "deadline_time": "15:30:00",
+      "action": "REBALANCE",
+      "label": "Scheduled Evaluation",
+      "mandatory": true,
+      "status": "EVALUATED",
+      "detail": "Evaluated within window"
+    },
+    {
+      "window_id": "engine_1:EOD_CLOSE_1830",
+      "short_window_id": "EOD_CLOSE_1830",
+      "strategy_id": "engine_1",
+      "scheduled_time": "18:30",
+      "deadline_time": "19:30:00",
+      "action": "EOD_CLOSE",
+      "label": "Post-Market Close Sync",
+      "mandatory": false,
+      "status": "EVALUATED",
+      "detail": "Evaluated within window"
+    },
+    {
+      "window_id": "engine_2:EOD_CLOSE_1830",
+      "short_window_id": "EOD_CLOSE_1830",
+      "strategy_id": "engine_2",
+      "scheduled_time": "18:30",
+      "deadline_time": "19:30:00",
+      "action": "EOD_CLOSE",
+      "label": "Post-Market Close Sync",
+      "mandatory": false,
+      "status": "EVALUATED",
+      "detail": "Evaluated within window"
+    }
+  ],
+  "strategies": [
+    {
+      "strategy_id": "engine_1",
+      "display_name": "Engine 1",
+      "segment": "PORTFOLIO",
+      "cadence": "AUTO",
+      "status": "ACTIVE",
+      "config_hash": "41e07230d33b",
+      "initial_capital_inr": 500000.0,
+      "cash_inr": 500000.0,
+      "invested_inr": 0,
+      "gross_exposure_pct": 0.0,
+      "equity_inr": 500000.0,
+      "high_water_mark_inr": 500000.0,
+      "daily_pnl_inr": 0.0,
+      "daily_return_pct": 0.0,
+      "daily_cost_inr": 0.0,
+      "total_cost_inr": 0.0,
+      "unallocated_fee_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 0.0,
+      "cum_pnl_inr": 0.0,
+      "cum_return_pct": 0.0,
+      "drawdown_pct": 0.0,
+      "open_count": 0,
+      "closed_today_count": 0,
+      "rebalance_month": null,
+      "kill_switch_state": "ACTIVE",
+      "kill_switch_reason": null,
+      "kill_switch": {
+        "max_daily_loss_pct": 0.05,
+        "max_drawdown_pct": 0.25,
+        "max_data_staleness_days": 5
+      },
+      "benchmarks": {
+        "dev_val": {
+          "start_date": "2018-06-01",
+          "end_date": "2024-12-31",
+          "config_hash": "257106033515",
+          "net_cagr": 0.29246906930202754,
+          "gross_cagr": 0.2964978831684244,
+          "excess_sharpe": 1.271450738246953,
+          "max_dd": -0.23418587421735593,
+          "ann_cost_drag_pct": 0.5761855500525711,
+          "beta_to_nifty": 0.46746055460689234,
+          "dsr_prob": 0.7296948397117615,
+          "psr_prob": 0.9992911033189847,
+          "trials": 127,
+          "total_trades": 126
+        },
+        "vault": {
+          "start_date": "2025-01-01",
+          "end_date": "2026-11-18",
+          "config_hash": "f9b4ebcb6db6",
+          "net_cagr": 0.0865419887093335,
+          "gross_cagr": 0.09311124379583857,
+          "excess_sharpe": 0.24491258224496715,
+          "max_dd": -0.16506129271963543,
+          "ann_cost_drag_pct": 0.6059618366679006,
+          "beta_to_nifty": 0.5298316248381195,
+          "dsr_prob": 0.013296022931845173,
+          "psr_prob": 0.6300509433600006,
+          "trials": 108,
+          "total_trades": 72
+        }
+      },
+      "reconciliation": {
+        "strategy_id": "engine_1",
+        "reconcile_mode": "CLOUD_OPEN_FILL_AUDIT",
+        "generated_at_ist": "2026-11-30 18:46:13 IST",
+        "status": "CLOUD_AUDIT_OK",
+        "reason": "No recorded fills yet; cloud Bhavcopy open-fill audit active.",
+        "days_completed": 1,
+        "canary_target_days": 20,
+        "canary_progress_pct": 5.0,
+        "paper_trades_count": 0,
+        "matched_bhavcopy_trades": 0,
+        "median_fill_drift_bps": null,
+        "max_fill_drift_bps": null,
+        "signed_adverse_slippage_bps": null,
+        "median_adverse_slippage_bps": null,
+        "notional_wtd_adverse_slippage_bps": null,
+        "est_open_drift_inr": 0.0
+      }
+    },
+    {
+      "strategy_id": "engine_2",
+      "display_name": "Engine 2",
+      "segment": "PORTFOLIO",
+      "cadence": "AUTO",
+      "status": "ACTIVE",
+      "config_hash": "3601cf706483",
+      "initial_capital_inr": 600000.0,
+      "cash_inr": 0.01,
+      "invested_inr": 592813.76,
+      "gross_exposure_pct": 100.0,
+      "equity_inr": 592813.77,
+      "high_water_mark_inr": 600000.0,
+      "daily_pnl_inr": -7186.23,
+      "daily_return_pct": -1.1977,
+      "daily_cost_inr": 7132.51,
+      "total_cost_inr": 7132.51,
+      "unallocated_fee_inr": 6000.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": -53.72,
+      "cum_pnl_inr": -7186.23,
+      "cum_return_pct": -1.1977,
+      "drawdown_pct": -1.1977,
+      "open_count": 3,
+      "closed_today_count": 0,
+      "rebalance_month": null,
+      "kill_switch_state": "ACTIVE",
+      "kill_switch_reason": null,
+      "kill_switch": {
+        "max_daily_loss_pct": 0.08,
+        "max_drawdown_pct": 0.3,
+        "max_data_staleness_days": 7
+      },
+      "benchmarks": {
+        "dev_val": {
+          "start_date": "2018-06-01",
+          "end_date": "2024-12-31",
+          "config_hash": "3601cf706483",
+          "net_cagr": 0.18867182494925627,
+          "gross_cagr": 0.19196407495336043,
+          "excess_sharpe": 0.7188307743840905,
+          "max_dd": -0.2619523678327538,
+          "ann_cost_drag_pct": 0.19327618597457838,
+          "beta_to_nifty": 0.2515506782535904,
+          "dsr_prob": 0.2318520865373253,
+          "psr_prob": 0.9640371841253593,
+          "trials": 112,
+          "total_trades": 18
+        },
+        "vault": {
+          "start_date": "2025-01-01",
+          "end_date": "2026-11-18",
+          "config_hash": "3601cf706483",
+          "net_cagr": 0.2447635320677206,
+          "gross_cagr": 0.25344629350661574,
+          "excess_sharpe": 0.9049967171269584,
+          "max_dd": -0.1930612307663876,
+          "ann_cost_drag_pct": 0.1527283973429399,
+          "beta_to_nifty": 0.020603759187932037,
+          "dsr_prob": 0.10780013121819981,
+          "psr_prob": 0.8877517935723098,
+          "trials": 88,
+          "total_trades": 6
+        }
+      },
+      "reconciliation": {
+        "strategy_id": "engine_2",
+        "reconcile_mode": "CLOUD_EOD_N_A",
+        "generated_at_ist": "2026-11-30 18:46:13 IST",
+        "status": "PENDING_LOCAL_SYNC",
+        "reason": "Cloud NSE Bhavcopy open-fill audit not applicable to segment 'LRS_ETF'; awaiting local shadow reconcile.",
+        "days_completed": 1,
+        "canary_target_days": 20,
+        "canary_progress_pct": 5.0
+      }
+    }
+  ],
+  "strategy_lifecycle": [
+    {
+      "strategy_id": "engine_3",
+      "display_name": "Engine 3",
+      "status": "PAUSED",
+      "initial_capital_inr": 800000.0,
+      "promoted_at_ist": "2026-11-28 08:41:32 IST",
+      "status_updated_at_ist": "2026-11-29 23:20:55 IST",
+      "config_hash": "721130820244",
+      "benchmarks": {
+        "dev_val": {
+          "start_date": "2018-06-01",
+          "end_date": "2024-12-31",
+          "config_hash": "721130820244",
+          "net_cagr": 0.39820002664468657,
+          "gross_cagr": 0.4358923163031876,
+          "excess_sharpe": 1.4170280404627766,
+          "max_dd": -0.32080606813392054,
+          "ann_cost_drag_pct": 8.015183945427925,
+          "beta_to_nifty": 0.6960350148178474,
+          "dsr_prob": 0.8314439348277547,
+          "psr_prob": 0.9997343750083991,
+          "trials": 124,
+          "total_trades": 1080
+        },
+        "vault": {
+          "start_date": "2025-01-01",
+          "end_date": "2026-11-18",
+          "config_hash": "114acacac490",
+          "net_cagr": 0.09693093653232054,
+          "gross_cagr": 0.12848379252266806,
+          "excess_sharpe": 0.27134537718950624,
+          "max_dd": -0.29944257828185294,
+          "ann_cost_drag_pct": 2.6689903162606843,
+          "beta_to_nifty": 0.9872614915301661,
+          "dsr_prob": 0.04745769604511534,
+          "psr_prob": 0.6434575599749404,
+          "trials": 28,
+          "total_trades": 315
+        }
+      }
+    },
+    {
+      "strategy_id": "engine_4",
+      "display_name": "Engine 4",
+      "status": "RETIRED",
+      "initial_capital_inr": 800000.0,
+      "promoted_at_ist": "2026-11-28 08:41:32 IST",
+      "status_updated_at_ist": "2026-11-29 23:03:13 IST",
+      "config_hash": "dbd1fe2f5c81",
+      "benchmarks": {
+        "dev_val": {
+          "start_date": "2018-06-01",
+          "end_date": "2024-12-31",
+          "config_hash": "dbd1fe2f5c81",
+          "net_cagr": 0.1659499740585808,
+          "gross_cagr": 0.2017209905030073,
+          "excess_sharpe": 0.9642112587904198,
+          "max_dd": -0.14824252397323245,
+          "ann_cost_drag_pct": 5.459773440107251,
+          "beta_to_nifty": 0.32961244593081757,
+          "dsr_prob": 0.4566735240657276,
+          "psr_prob": 0.9930333152078827,
+          "trials": 109,
+          "total_trades": 250
+        },
+        "vault": {
+          "start_date": "2025-01-01",
+          "end_date": "2026-11-18",
+          "config_hash": "dbd1fe2f5c81",
+          "net_cagr": 0.11142944564418511,
+          "gross_cagr": 0.13926912695741844,
+          "excess_sharpe": 0.42368875552013413,
+          "max_dd": -0.15421119236313452,
+          "ann_cost_drag_pct": 2.9779201552029564,
+          "beta_to_nifty": 0.4518720784411391,
+          "dsr_prob": 0.03520474199771004,
+          "psr_prob": 0.7164870578766683,
+          "trials": 69,
+          "total_trades": 61
+        }
+      }
+    },
+    {
+      "strategy_id": "engine_5",
+      "display_name": "Engine 5",
+      "status": "RETIRED",
+      "initial_capital_inr": 500000.0,
+      "promoted_at_ist": "2026-11-29 22:26:00 IST",
+      "status_updated_at_ist": "2026-11-29 23:03:15 IST",
+      "config_hash": "46dc364c6a28",
+      "benchmarks": {
+        "dev_val": {
+          "start_date": "2018-06-01",
+          "end_date": "2024-12-31",
+          "config_hash": "46dc364c6a28",
+          "net_cagr": 0.23756662662294903,
+          "gross_cagr": 0.25981148748843896,
+          "excess_sharpe": 1.3355294276662644,
+          "max_dd": -0.2312682598301392,
+          "ann_cost_drag_pct": 4.224108312317739,
+          "beta_to_nifty": 0.19270214138387545,
+          "dsr_prob": 0.7681391484668919,
+          "psr_prob": 0.9995656452685479,
+          "trials": 141,
+          "total_trades": 526
+        },
+        "vault": {
+          "start_date": "2025-01-01",
+          "end_date": "2026-11-18",
+          "config_hash": "46dc364c6a28",
+          "net_cagr": 0.07130527478553628,
+          "gross_cagr": 0.09751060256243038,
+          "excess_sharpe": 0.17450876279886804,
+          "max_dd": -0.07001289181539583,
+          "ann_cost_drag_pct": 2.5172198625558218,
+          "beta_to_nifty": 0.2913722377600739,
+          "dsr_prob": 0.00784136392887621,
+          "psr_prob": 0.5937731844160619,
+          "trials": 143,
+          "total_trades": 197
+        }
+      }
+    }
+  ],
+  "unified_positions": [
+    {
+      "position_id": "engine_2:RSST:2026-11-30:15:15",
+      "strategy_id": "engine_2",
+      "instrument_id": "RSST",
+      "isin": null,
+      "symbol": "RSST",
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "direction": 1,
+      "qty": 80.14282962300994,
+      "avg_entry_price": 2959.0543921096832,
+      "entry_date": "2026-11-30",
+      "entry_time": "15:15",
+      "last_price": 2957.932874743652,
+      "prev_close": 2957.932874743652,
+      "sl_price": null,
+      "tp_price": null,
+      "hold_days": 1,
+      "expiry_date": null,
+      "lot_size": null,
+      "margin_blocked_inr": 237146.9919920656,
+      "entry_cost_inr": 419.0043415916689,
+      "exit_cost_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": -89.88157518508413,
+      "gross_pnl_inr": -89.88157518508413,
+      "total_cost_inr": 419.0043415916689,
+      "net_pnl_inr": -508.885916776753,
+      "net_bps": -21.45867052759325,
+      "exit_date": null,
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "status": "OPEN",
+      "metadata": {}
+    },
+    {
+      "position_id": "engine_2:GDE:2026-11-30:15:15",
+      "strategy_id": "engine_2",
+      "instrument_id": "GDE",
+      "isin": null,
+      "symbol": "GDE",
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "direction": 1,
+      "qty": 41.29142958989991,
+      "avg_entry_price": 4307.437300198362,
+      "entry_date": "2026-11-30",
+      "entry_time": "15:15",
+      "last_price": 4305.8047294189455,
+      "prev_close": 4305.8047294189455,
+      "sl_price": null,
+      "tp_price": null,
+      "hold_days": 1,
+      "expiry_date": null,
+      "lot_size": null,
+      "margin_blocked_inr": 177860.24399404923,
+      "entry_cost_inr": 356.75325619375167,
+      "exit_cost_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": -67.4111813888131,
+      "gross_pnl_inr": -67.4111813888131,
+      "total_cost_inr": 356.75325619375167,
+      "net_pnl_inr": -424.1644375825648,
+      "net_bps": -23.84818709664855,
+      "exit_date": null,
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "status": "OPEN",
+      "metadata": {}
+    },
+    {
+      "position_id": "engine_2:DBMF_UCITS:2026-11-30:15:15",
+      "strategy_id": "engine_2",
+      "instrument_id": "DBMF_UCITS",
+      "isin": null,
+      "symbol": "DBMF_UCITS",
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "direction": 1,
+      "qty": 14.24642961395628,
+      "avg_entry_price": 12484.548677362036,
+      "entry_date": "2026-11-30",
+      "entry_time": "15:15",
+      "last_price": 12491.81893331604,
+      "prev_close": 12491.81893331604,
+      "sl_price": null,
+      "tp_price": null,
+      "hold_days": 1,
+      "expiry_date": null,
+      "lot_size": null,
+      "margin_blocked_inr": 177860.24399404923,
+      "entry_cost_inr": 356.75325619375167,
+      "exit_cost_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 103.5751897241763,
+      "gross_pnl_inr": 103.5751897241763,
+      "total_cost_inr": 356.75325619375167,
+      "net_pnl_inr": -253.17806646957536,
+      "net_bps": -14.234663170598488,
+      "exit_date": null,
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "status": "OPEN",
+      "metadata": {}
+    }
+  ],
+  "recent_trades": [
+    {
+      "trade_id": "engine_2_20261130_0003_DBMFUCITS",
+      "strategy_id": "engine_2",
+      "trade_date": "2026-11-30",
+      "exec_time_ist": "15:15",
+      "symbol": "DBMF_UCITS",
+      "side": "BUY",
+      "qty": 14.2464,
+      "price": 12484.5487,
+      "notional_inr": 177860.24,
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "cost_inr": 356.75,
+      "statutory_inr": 8.89,
+      "brokerage_gst_inr": 170.0,
+      "slippage_inr": 177.86,
+      "realized_pnl_inr": 0.0,
+      "reason": "EXECUTION"
+    },
+    {
+      "trade_id": "engine_2_20261130_0002_GDE",
+      "strategy_id": "engine_2",
+      "trade_date": "2026-11-30",
+      "exec_time_ist": "15:15",
+      "symbol": "GDE",
+      "side": "BUY",
+      "qty": 41.2914,
+      "price": 4307.4373,
+      "notional_inr": 177860.24,
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "cost_inr": 356.75,
+      "statutory_inr": 8.89,
+      "brokerage_gst_inr": 170.0,
+      "slippage_inr": 177.86,
+      "realized_pnl_inr": 0.0,
+      "reason": "EXECUTION"
+    },
+    {
+      "trade_id": "engine_2_20261130_0001_RSST",
+      "strategy_id": "engine_2",
+      "trade_date": "2026-11-30",
+      "exec_time_ist": "15:15",
+      "symbol": "RSST",
+      "side": "BUY",
+      "qty": 80.1428,
+      "price": 2959.0544,
+      "notional_inr": 237146.99,
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "cost_inr": 419.0,
+      "statutory_inr": 11.86,
+      "brokerage_gst_inr": 170.0,
+      "slippage_inr": 237.15,
+      "realized_pnl_inr": 0.0,
+      "reason": "EXECUTION"
+    }
+  ],
+  "intraday_curve": [],
+  "scanners": [
+    {
+      "strategy_id": "engine_1",
+      "title": "Engine 1 \u2014 Live Allocation",
+      "subtitle": "T-1 (2026-11-27) breakouts >= \u20b910Cr ADV, >= 2.0x Tov, >= 40% Dlv",
+      "columns": [
+        {
+          "key": "symbol",
+          "label": "Symbol",
+          "fmt": "symbol"
+        },
+        {
+          "key": "status",
+          "label": "State",
+          "fmt": "badge"
+        },
+        {
+          "key": "close",
+          "label": "T-1 Close",
+          "fmt": "inr"
+        },
+        {
+          "key": "gain_pct",
+          "label": "Gain / Brk%",
+          "fmt": "pct"
+        },
+        {
+          "key": "units",
+          "label": "Units",
+          "fmt": "num"
+        },
+        {
+          "key": "tov_mult",
+          "label": "Tov/ADV",
+          "fmt": "num"
+        },
+        {
+          "key": "dlv_pct",
+          "label": "Deliv%",
+          "fmt": "pct"
+        },
+        {
+          "key": "score",
+          "label": "Score",
+          "fmt": "num"
+        }
+      ],
+      "rows": [],
+      "meta_badges": [
+        {
+          "label": "T-1",
+          "value": "2026-11-27"
+        },
+        {
+          "label": "Breadth50",
+          "value": "52.8%"
+        },
+        {
+          "label": "Slots",
+          "value": "0/12"
+        },
+        {
+          "label": "Winners",
+          "value": "0"
+        },
+        {
+          "label": "Regime",
+          "value": "RISK_ON"
+        }
+      ]
+    },
+    {
+      "strategy_id": "engine_2",
+      "title": "Engine 2 \u2014 Live Allocation",
+      "subtitle": "USD/INR = Rs 92.36 (2026-11-30) \u00b7 REBALANCE ACTIVE",
+      "columns": [
+        {
+          "key": "symbol",
+          "label": "Sleeve",
+          "fmt": "symbol"
+        },
+        {
+          "key": "ibkr_ticker",
+          "label": "Ticker",
+          "fmt": "text"
+        },
+        {
+          "key": "usd_px",
+          "label": "USD Px",
+          "fmt": "num"
+        },
+        {
+          "key": "inr_px",
+          "label": "INR Px",
+          "fmt": "inr"
+        },
+        {
+          "key": "cur_wt_pct",
+          "label": "Cur Wt %",
+          "fmt": "num"
+        },
+        {
+          "key": "tgt_wt_pct",
+          "label": "Tgt Wt %",
+          "fmt": "num"
+        },
+        {
+          "key": "drift_pct",
+          "label": "Drift %",
+          "fmt": "pct"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "fmt": "badge"
+        }
+      ],
+      "rows": [
+        {
+          "symbol": "RSST",
+          "ibkr_ticker": "RSST",
+          "usd_px": 32.04,
+          "inr_px": 2959.05,
+          "cur_wt_pct": 0.0,
+          "tgt_wt_pct": 40.0,
+          "drift_pct": -40.0,
+          "status": "REBAL"
+        },
+        {
+          "symbol": "GDE",
+          "ibkr_ticker": "GDE",
+          "usd_px": 46.64,
+          "inr_px": 4307.44,
+          "cur_wt_pct": 0.0,
+          "tgt_wt_pct": 30.0,
+          "drift_pct": -30.0,
+          "status": "REBAL"
+        },
+        {
+          "symbol": "DBMF_UCITS",
+          "ibkr_ticker": "DBMF.L",
+          "usd_px": 135.18,
+          "inr_px": 12484.55,
+          "cur_wt_pct": 0.0,
+          "tgt_wt_pct": 30.0,
+          "drift_pct": -30.0,
+          "status": "REBAL"
+        }
+      ],
+      "meta_badges": [
+        {
+          "label": "USD/INR",
+          "value": "Rs 92.36"
+        },
+        {
+          "label": "Next Check",
+          "value": "TODAY"
+        }
+      ]
+    }
+  ],
+  "daily_paper_report": {
+    "ledger": [
+      {
+        "date": "2026-11-30",
+        "market_holiday": false,
+        "regime": "UNKNOWN",
+        "nifty_tri_ret": 0.021219,
+        "vix_lag1": 16.55,
+        "missed_windows_count": 0,
+        "combined_initial_inr": 1100000.0,
+        "combined_equity_inr": 1092813.77,
+        "combined_day_pnl_inr": -7186.23,
+        "combined_cum_pnl_inr": -7186.23,
+        "combined_cost_inr": 7132.51,
+        "strategies": {
+          "engine_1": {
+            "equity_inr": 500000.0,
+            "initial_capital_inr": 500000.0,
+            "start_equity_inr": 500000.0,
+            "day_pnl_inr": 0.0,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": 0.0,
+            "day_return": 0.0,
+            "cum_pnl_inr": 0.0,
+            "cum_return_pct": 0.0,
+            "trades_count": 0,
+            "open_count": 0,
+            "closed_today_count": 0,
+            "turnover_inr": 0.0,
+            "cost_inr": 0.0,
+            "gross_exposure": 0.0,
+            "drawdown_pct": 0.0,
+            "kill_switch_state": "ACTIVE"
+          },
+          "engine_2": {
+            "equity_inr": 592813.77,
+            "initial_capital_inr": 600000.0,
+            "start_equity_inr": 600000.0,
+            "day_pnl_inr": -7186.23,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": -53.72,
+            "day_return": -0.011977047311142863,
+            "cum_pnl_inr": -7186.23,
+            "cum_return_pct": -1.1977,
+            "trades_count": 3,
+            "open_count": 3,
+            "closed_today_count": 0,
+            "turnover_inr": 592867.48,
+            "cost_inr": 7132.51,
+            "gross_exposure": 1.0,
+            "drawdown_pct": -1.1977,
+            "kill_switch_state": "ACTIVE"
+          }
+        }
+      }
+    ]
+  },
+  "replay_audits": [],
+  "reconciliation_reports": [
+    {
+      "strategy_id": "engine_1",
+      "markdown": "# Stage 6 Cloud Open-Fill Execution Audit \u2014 `engine_1`\n\n- **Generated:** `2026-11-30 18:46:13 IST`\n- **Mode:** `CLOUD_OPEN_FILL_AUDIT`\n- **Status:** `CLOUD_AUDIT_OK`\n- **Canary Progress:** `1/20` sessions (5.0%)\n- **Note:** No recorded fills yet; cloud Bhavcopy open-fill audit active.\n"
+    },
+    {
+      "strategy_id": "engine_3",
+      "markdown": "# Stage 6 Cloud Open-Fill Execution Audit \u2014 `engine_3`\n\n- **Generated:** `2026-11-30 18:46:13 IST`\n- **Mode:** `CLOUD_OPEN_FILL_AUDIT`\n- **Status:** `CLOUD_AUDIT_OK`\n- **Canary Progress:** `0/20` sessions (0.0%)\n- **Note:** No recorded fills yet; cloud Bhavcopy open-fill audit active.\n"
+    },
+    {
+      "strategy_id": "engine_2",
+      "markdown": "# Stage 6 Shadow Reconciliation \u2014 `engine_2`\n\n- **Generated:** `2026-11-30 18:46:13 IST`\n- **Mode:** `CLOUD_EOD_N_A`\n- **Status:** `PENDING_LOCAL_SYNC`\n- **Canary Progress:** `1/20` sessions (5.0%)\n- **Note:** Cloud NSE Bhavcopy open-fill audit not applicable to segment 'CORE'; awaiting local shadow reconcile.\n"
+    }
+  ],
+  "audit_md": "# Live Causal Paper Audit \u2014 `2026-11-30`\nGenerated: `2026-11-30 18:46:01 IST` | Market Holiday: `False`\n\n- **Combined Equity:** `Rs 1,092,813.77` | **Day Net PnL:** `Rs -7,186.23` (Day Costs: `Rs 7,132.51`)\n- **`engine_1` (CORE)**: Equity `Rs 500,000.00` | Day `Rs +0.00` | Open `0` / Closed `0` | Kill-Switch `ACTIVE`\n- **`engine_2` (CORE)**: Equity `Rs 592,813.77` | Day `Rs -7,186.23` | Open `3` / Closed `0` | Kill-Switch `ACTIVE`\n- **Evaluated Windows:** `engine_1:OPEN_0920, engine_1:EOD_1515, engine_2:EOD_1515, engine_1:EOD_CLOSE_1830, engine_2:EOD_CLOSE_1830`\n- **Missed Windows:** `0`\n"
+}
