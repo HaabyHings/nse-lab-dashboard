@@ -1,0 +1,3222 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-04 20:15:04 IST",
+  "updated_at_epoch": 1796395504,
+  "session_date": "2026-12-04",
+  "feed_backend": "cloud",
+  "is_market_live": false,
+  "market_holiday": false,
+  "available_dates": [
+    "2026-12-04",
+    "2026-12-03",
+    "2026-12-02",
+    "2026-12-01",
+    "2026-11-30"
+  ],
+  "default_chart_symbol": "MEESHO",
+  "macro_snapshot": {
+    "latest_eod_date": "2026-12-04",
+    "nifty_tri_date": "2026-12-04",
+    "nifty_tri_close": 31138.38,
+    "nifty_tri_ret": 0.001965,
+    "vix_lag1": 15.31,
+    "rf_ann_pct": 5.61,
+    "goldbees_prev_close": 103.63
+  },
+  "nifty_live": {
+    "date": "2026-12-04",
+    "price": 25698.9,
+    "prev_close": 25648.5,
+    "open": 25677.65,
+    "day_ret": 0.001965,
+    "open_to_now_ret": 0.000828,
+    "as_of_time": "15:30",
+    "source": "LIVE_5M"
+  },
+  "data_freshness": {
+    "latest_eod_date": "2026-12-04",
+    "eod_lag_days": 0,
+    "usdinr_rate": 92.96,
+    "usdinr_date": "2026-12-04",
+    "lrs_quote_dates": {
+      "RSST": "2026-12-04",
+      "GDE": "2026-12-04",
+      "DBMF_UCITS": "2026-12-04"
+    },
+    "next_window": null
+  },
+  "evaluated_windows": [
+    "engine_1:OPEN_0920",
+    "engine_7:OPEN_0920",
+    "engine_6:OPEN_0920",
+    "engine_1:EOD_1515",
+    "engine_7:EOD_1515",
+    "engine_6:EOD_1515",
+    "engine_1:EOD_CLOSE_1830",
+    "engine_7:EOD_CLOSE_1830",
+    "engine_6:EOD_CLOSE_1830",
+    "engine_2:EOD_CLOSE_1830",
+    "engine_2:US_OPEN_2015"
+  ],
+  "missed_windows": {},
+  "schedule_status": [
+    {
+      "window_id": "engine_1:OPEN_0920",
+      "short_window_id": "OPEN_0920",
+      "strategy_id": "engine_1",
+      "scheduled_time": "09:20",
+      "deadline_time": "10:20:00",
+      "action": "REBALANCE",
+      "label": "Scheduled Evaluation",
+      "mandatory": true,
+      "status": "EVALUATED",
+      "detail": "Evaluated within window"
+    },
+    {
+      "window_id": "engine_7:OPEN_0920",
+      "short_window_id": "OPEN_0920",
+      "strategy_id": "engine_7",
+      "scheduled_time": "09:20",
+      "deadline_time": "10:20:00",
+      "action": "REBALANCE",
+      "label": "Scheduled Evaluation",
+      "mandatory": true,
+      "status": "EVALUATED",
+      "detail": "Evaluated within window"
+    },
+    {
+      "window_id": "engine_6:OPEN_0920",
+      "short_window_id": "OPEN_0920",
+      "strategy_id": "engine_6",
+      "scheduled_time": "09:20",
+      "deadline_time": "10:20:00",
+      "action": "REBALANCE",
+      "label": "Scheduled Evaluation",
+      "mandatory": true,
+      "status": "EVALUATED",
+      "detail": "Evaluated within window"
+    },
+    {
+      "window_id": "engine_1:EOD_1515",
+      "short_window_id": "EOD_1515",
+      "strategy_id": "engine_1",
+      "scheduled_time": "15:15",
+      "deadline_time": "15:30:00",
+      "action": "MTM",
+      "label": "Scheduled Evaluation",
+      "mandatory": false,
+      "status": "EVALUATED",
+      "detail": "Evaluated within window"
+    },
+    {
+      "window_id": "engine_7:EOD_1515",
+      "short_window_id": "EOD_1515",
+      "strategy_id": "engine_7",
+      "scheduled_time": "15:15",
+      "deadline_time": "15:30:00",
+      "action": "MTM",
+      "label": "Scheduled Evaluation",
+      "mandatory": false,
+      "status": "EVALUATED",
+      "detail": "Evaluated within window"
+    },
+    {
+      "window_id": "engine_6:EOD_1515",
+      "short_window_id": "EOD_1515",
+      "strategy_id": "engine_6",
+      "scheduled_time": "15:15",
+      "deadline_time": "15:30:00",
+      "action": "MTM",
+      "label": "Scheduled Evaluation",
+      "mandatory": false,
+      "status": "EVALUATED",
+      "detail": "Evaluated within window"
+    },
+    {
+      "window_id": "engine_1:EOD_CLOSE_1830",
+      "short_window_id": "EOD_CLOSE_1830",
+      "strategy_id": "engine_1",
+      "scheduled_time": "18:30",
+      "deadline_time": "19:30:00",
+      "action": "EOD_CLOSE",
+      "label": "Post-Market Close Sync",
+      "mandatory": false,
+      "status": "EVALUATED",
+      "detail": "Evaluated within window"
+    },
+    {
+      "window_id": "engine_7:EOD_CLOSE_1830",
+      "short_window_id": "EOD_CLOSE_1830",
+      "strategy_id": "engine_7",
+      "scheduled_time": "18:30",
+      "deadline_time": "19:30:00",
+      "action": "EOD_CLOSE",
+      "label": "Post-Market Close Sync",
+      "mandatory": false,
+      "status": "EVALUATED",
+      "detail": "Evaluated within window"
+    },
+    {
+      "window_id": "engine_6:EOD_CLOSE_1830",
+      "short_window_id": "EOD_CLOSE_1830",
+      "strategy_id": "engine_6",
+      "scheduled_time": "18:30",
+      "deadline_time": "19:30:00",
+      "action": "EOD_CLOSE",
+      "label": "Post-Market Close Sync",
+      "mandatory": false,
+      "status": "EVALUATED",
+      "detail": "Evaluated within window"
+    },
+    {
+      "window_id": "engine_2:EOD_CLOSE_1830",
+      "short_window_id": "EOD_CLOSE_1830",
+      "strategy_id": "engine_2",
+      "scheduled_time": "18:30",
+      "deadline_time": "19:30:00",
+      "action": "EOD_CLOSE",
+      "label": "Post-Market Close Sync",
+      "mandatory": false,
+      "status": "EVALUATED",
+      "detail": "Evaluated within window"
+    },
+    {
+      "window_id": "engine_2:US_OPEN_2015",
+      "short_window_id": "US_OPEN_2015",
+      "strategy_id": "engine_2",
+      "scheduled_time": "20:15",
+      "deadline_time": "21:15:00",
+      "action": "REBALANCE",
+      "label": "Scheduled Evaluation",
+      "mandatory": true,
+      "status": "EVALUATED",
+      "detail": "Evaluated within window"
+    }
+  ],
+  "strategies": [
+    {
+      "strategy_id": "engine_1",
+      "display_name": "Engine 1",
+      "segment": "PORTFOLIO",
+      "cadence": "AUTO",
+      "status": "ACTIVE",
+      "config_hash": "41e07230d33b",
+      "initial_capital_inr": 500000.0,
+      "cash_inr": 263712.2,
+      "invested_inr": 237258.2,
+      "gross_exposure_pct": 47.36,
+      "equity_inr": 500970.4,
+      "high_water_mark_inr": 501140.87,
+      "daily_pnl_inr": 99.73,
+      "daily_return_pct": 0.0199,
+      "daily_cost_inr": 85.87,
+      "total_cost_inr": 516.15,
+      "unallocated_fee_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 1486.55,
+      "cum_pnl_inr": 970.4,
+      "cum_return_pct": 0.1941,
+      "drawdown_pct": -0.034,
+      "open_count": 6,
+      "closed_today_count": 0,
+      "rebalance_month": null,
+      "kill_switch_state": "ACTIVE",
+      "kill_switch_reason": null,
+      "kill_switch": {
+        "max_daily_loss_pct": 0.05,
+        "max_drawdown_pct": 0.25,
+        "max_data_staleness_days": 5,
+        "max_orders_per_day": 25,
+        "max_daily_turnover_frac": 2.5,
+        "event_pause": false
+      },
+      "benchmarks": {
+        "dev_val": {
+          "start_date": "2018-06-01",
+          "end_date": "2024-12-31",
+          "config_hash": "257106033515",
+          "net_cagr": 0.29246906930202754,
+          "gross_cagr": 0.2964978831684244,
+          "excess_sharpe": 1.271450738246953,
+          "max_dd": -0.23418587421735593,
+          "ann_cost_drag_pct": 0.5761855500525711,
+          "beta_to_nifty": 0.46746055460689234,
+          "dsr_prob": 0.7296948397117615,
+          "psr_prob": 0.9992911033189847,
+          "trials": 127,
+          "total_trades": 126
+        },
+        "vault": {
+          "start_date": "2025-01-01",
+          "end_date": "2026-11-18",
+          "config_hash": "f9b4ebcb6db6",
+          "net_cagr": 0.0865419887093335,
+          "gross_cagr": 0.09311124379583857,
+          "excess_sharpe": 0.24491258224496715,
+          "max_dd": -0.16506129271963543,
+          "ann_cost_drag_pct": 0.6059618366679006,
+          "beta_to_nifty": 0.5298316248381195,
+          "dsr_prob": 0.013296022931845173,
+          "psr_prob": 0.6300509433600006,
+          "trials": 108,
+          "total_trades": 72
+        }
+      },
+      "reconciliation": {
+        "strategy_id": "engine_1",
+        "reconcile_mode": "CLOUD_OPEN_FILL_AUDIT",
+        "generated_at_ist": "2026-12-04 18:46:15 IST",
+        "status": "CLOUD_AUDIT_OK",
+        "audit_window_start": "2026-12-01",
+        "audit_window_end": "2026-12-04",
+        "days_completed": 5,
+        "canary_target_days": 20,
+        "canary_progress_pct": 25.0,
+        "canary_min_fills": 10,
+        "canary_fills_completed": 6,
+        "canary_fills_progress_pct": 60.0,
+        "canary_ready": false,
+        "canary_blocking_reasons": [
+          "INSUFFICIENT_DAYS: 5/20",
+          "INSUFFICIENT_FILLS: 6/10"
+        ],
+        "paper_trades_count": 6,
+        "matched_bhavcopy_trades": 6,
+        "median_fill_drift_bps": 38.53,
+        "max_fill_drift_bps": 114.28,
+        "signed_adverse_slippage_bps": -19.225,
+        "median_adverse_slippage_bps": 4.48,
+        "notional_wtd_adverse_slippage_bps": -19.233,
+        "est_open_drift_inr": 463.45,
+        "session_date_audited": "2026-12-04",
+        "session_trades_matched": 1,
+        "session_median_drift_bps": 33.15,
+        "session_wtd_adverse_slippage_bps": 33.15,
+        "session_open_drift_inr": -129.6,
+        "recent_fill_checks": [
+          {
+            "date": "2026-12-01",
+            "exec_time_ist": "09:20",
+            "symbol": "MEESHO",
+            "side": "BUY",
+            "paper_price": 261.8,
+            "nse_open": 264.1,
+            "notional_inr": 39793.6,
+            "abs_drift_bps": 87.09,
+            "adverse_slippage_bps": -87.09,
+            "pnl_vs_open_inr": 349.6
+          },
+          {
+            "date": "2026-12-01",
+            "exec_time_ist": "09:20",
+            "symbol": "ABDL",
+            "side": "BUY",
+            "paper_price": 860.95,
+            "nse_open": 858.4,
+            "notional_inr": 39603.7,
+            "abs_drift_bps": 29.71,
+            "adverse_slippage_bps": 29.71,
+            "pnl_vs_open_inr": -117.3
+          },
+          {
+            "date": "2026-12-01",
+            "exec_time_ist": "09:20",
+            "symbol": "MANKIND",
+            "side": "BUY",
+            "paper_price": 2740.6001,
+            "nse_open": 2746.3,
+            "notional_inr": 38368.4,
+            "abs_drift_bps": 20.75,
+            "adverse_slippage_bps": -20.75,
+            "pnl_vs_open_inr": 79.8
+          },
+          {
+            "date": "2026-12-03",
+            "exec_time_ist": "09:20",
+            "symbol": "METROPOLIS",
+            "side": "BUY",
+            "paper_price": 617.65,
+            "nse_open": 614.95,
+            "notional_inr": 39529.6,
+            "abs_drift_bps": 43.91,
+            "adverse_slippage_bps": 43.91,
+            "pnl_vs_open_inr": -172.8
+          },
+          {
+            "date": "2026-12-03",
+            "exec_time_ist": "09:20",
+            "symbol": "THELEELA",
+            "side": "BUY",
+            "paper_price": 713.65,
+            "nse_open": 721.9,
+            "notional_inr": 39250.75,
+            "abs_drift_bps": 114.28,
+            "adverse_slippage_bps": -114.28,
+            "pnl_vs_open_inr": 453.75
+          },
+          {
+            "date": "2026-12-04",
+            "exec_time_ist": "09:20",
+            "symbol": "SUDEEPPHRM",
+            "side": "BUY",
+            "paper_price": 1452.8,
+            "nse_open": 1448.0,
+            "notional_inr": 39225.6,
+            "abs_drift_bps": 33.15,
+            "adverse_slippage_bps": 33.15,
+            "pnl_vs_open_inr": -129.6
+          }
+        ]
+      }
+    },
+    {
+      "strategy_id": "engine_2",
+      "display_name": "Engine 2",
+      "segment": "PORTFOLIO",
+      "cadence": "AUTO",
+      "status": "ACTIVE",
+      "config_hash": "3601cf706483",
+      "initial_capital_inr": 600000.0,
+      "cash_inr": 0.01,
+      "invested_inr": 598009.13,
+      "gross_exposure_pct": 100.0,
+      "equity_inr": 598009.13,
+      "high_water_mark_inr": 603457.58,
+      "daily_pnl_inr": -5448.44,
+      "daily_return_pct": -0.9029,
+      "daily_cost_inr": 0.0,
+      "total_cost_inr": 7132.51,
+      "unallocated_fee_inr": 6000.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 5141.65,
+      "cum_pnl_inr": -1990.87,
+      "cum_return_pct": -0.3318,
+      "drawdown_pct": -0.9029,
+      "open_count": 3,
+      "closed_today_count": 0,
+      "rebalance_month": null,
+      "kill_switch_state": "ACTIVE",
+      "kill_switch_reason": null,
+      "kill_switch": {
+        "max_daily_loss_pct": 0.08,
+        "max_drawdown_pct": 0.3,
+        "max_data_staleness_days": 7,
+        "max_orders_per_day": 15,
+        "max_daily_turnover_frac": 2.0,
+        "event_pause": false
+      },
+      "benchmarks": {
+        "dev_val": {
+          "start_date": "2018-06-01",
+          "end_date": "2024-12-31",
+          "config_hash": "3601cf706483",
+          "net_cagr": 0.18867182494925627,
+          "gross_cagr": 0.19196407495336043,
+          "excess_sharpe": 0.7188307743840905,
+          "max_dd": -0.2619523678327538,
+          "ann_cost_drag_pct": 0.19327618597457838,
+          "beta_to_nifty": 0.2515506782535904,
+          "dsr_prob": 0.2318520865373253,
+          "psr_prob": 0.9640371841253593,
+          "trials": 112,
+          "total_trades": 18
+        },
+        "vault": {
+          "start_date": "2025-01-01",
+          "end_date": "2026-11-18",
+          "config_hash": "3601cf706483",
+          "net_cagr": 0.2447635320677206,
+          "gross_cagr": 0.25344629350661574,
+          "excess_sharpe": 0.9049967171269584,
+          "max_dd": -0.1930612307663876,
+          "ann_cost_drag_pct": 0.1527283973429399,
+          "beta_to_nifty": 0.020603759187932037,
+          "dsr_prob": 0.10780013121819981,
+          "psr_prob": 0.8877517935723098,
+          "trials": 88,
+          "total_trades": 6
+        }
+      },
+      "reconciliation": {
+        "strategy_id": "engine_2",
+        "reconcile_mode": "CLOUD_EOD_N_A",
+        "generated_at_ist": "2026-12-04 18:46:17 IST",
+        "status": "PENDING_LOCAL_SYNC",
+        "reason": "Cloud NSE Bhavcopy open-fill audit not applicable to segment 'LRS_ETF'; awaiting local shadow reconcile.",
+        "days_completed": 5,
+        "canary_target_days": 20,
+        "canary_progress_pct": 25.0,
+        "canary_min_fills": 3,
+        "canary_fills_completed": 3,
+        "canary_fills_progress_pct": 100.0,
+        "canary_ready": false,
+        "canary_blocking_reasons": [
+          "INSUFFICIENT_DAYS: 5/20",
+          "AUDIT_STATUS: PENDING_LOCAL_SYNC"
+        ]
+      }
+    },
+    {
+      "strategy_id": "engine_6",
+      "display_name": "Engine 6",
+      "segment": "PORTFOLIO",
+      "cadence": "AUTO",
+      "status": "ACTIVE",
+      "config_hash": "600f863bd22b",
+      "initial_capital_inr": 500000.0,
+      "cash_inr": 500000.0,
+      "invested_inr": 0,
+      "gross_exposure_pct": 0.0,
+      "equity_inr": 500000.0,
+      "high_water_mark_inr": 500000.0,
+      "daily_pnl_inr": 0.0,
+      "daily_return_pct": 0.0,
+      "daily_cost_inr": 0.0,
+      "total_cost_inr": 0.0,
+      "unallocated_fee_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 0.0,
+      "cum_pnl_inr": 0.0,
+      "cum_return_pct": 0.0,
+      "drawdown_pct": 0.0,
+      "open_count": 0,
+      "closed_today_count": 0,
+      "rebalance_month": null,
+      "kill_switch_state": "ACTIVE",
+      "kill_switch_reason": null,
+      "kill_switch": {
+        "max_daily_loss_pct": 0.05,
+        "max_drawdown_pct": 0.25,
+        "max_data_staleness_days": 5,
+        "max_orders_per_day": 25,
+        "max_daily_turnover_frac": 2.5,
+        "event_pause": false
+      },
+      "benchmarks": {
+        "dev_val": {
+          "start_date": "2018-06-01",
+          "end_date": "2024-12-31",
+          "config_hash": "600f863bd22b",
+          "net_cagr": 0.28076720246454157,
+          "gross_cagr": 0.29943828824344476,
+          "excess_sharpe": 1.4563134374184492,
+          "max_dd": -0.12593745086196906,
+          "ann_cost_drag_pct": 3.518765840917127,
+          "beta_to_nifty": 0.2986830367780545,
+          "dsr_prob": 0.8300712985822052,
+          "psr_prob": 0.9998269972384292,
+          "trials": 172,
+          "total_trades": 501
+        },
+        "vault": {
+          "start_date": "2025-01-01",
+          "end_date": "2026-11-18",
+          "config_hash": "600f863bd22b",
+          "net_cagr": 0.10880226962063788,
+          "gross_cagr": 0.1307835690608128,
+          "excess_sharpe": 0.4463231983375632,
+          "max_dd": -0.1160899245547804,
+          "ann_cost_drag_pct": 1.8992231209428185,
+          "beta_to_nifty": 0.36399300753931013,
+          "dsr_prob": 0.016193283046570136,
+          "psr_prob": 0.7272077074285364,
+          "trials": 194,
+          "total_trades": 197
+        }
+      },
+      "reconciliation": {
+        "strategy_id": "engine_6",
+        "reconcile_mode": "CLOUD_OPEN_FILL_AUDIT",
+        "generated_at_ist": "2026-12-04 18:46:17 IST",
+        "status": "CLOUD_AUDIT_OK",
+        "reason": "No recorded fills yet; cloud Bhavcopy open-fill audit active.",
+        "days_completed": 3,
+        "canary_target_days": 20,
+        "canary_progress_pct": 15.0,
+        "canary_min_fills": 10,
+        "canary_fills_completed": 0,
+        "canary_fills_progress_pct": 0.0,
+        "canary_ready": false,
+        "canary_blocking_reasons": [
+          "INSUFFICIENT_DAYS: 3/20",
+          "INSUFFICIENT_FILLS: 0/10"
+        ],
+        "paper_trades_count": 0,
+        "matched_bhavcopy_trades": 0,
+        "median_fill_drift_bps": null,
+        "max_fill_drift_bps": null,
+        "signed_adverse_slippage_bps": null,
+        "median_adverse_slippage_bps": null,
+        "notional_wtd_adverse_slippage_bps": null,
+        "est_open_drift_inr": 0.0
+      }
+    },
+    {
+      "strategy_id": "engine_7",
+      "display_name": "Engine 7",
+      "segment": "PORTFOLIO",
+      "cadence": "AUTO",
+      "status": "ACTIVE",
+      "config_hash": "973c67223cc6",
+      "initial_capital_inr": 500000.0,
+      "cash_inr": 381196.68,
+      "invested_inr": 119674.12,
+      "gross_exposure_pct": 23.89,
+      "equity_inr": 500870.8,
+      "high_water_mark_inr": 500926.58,
+      "daily_pnl_inr": 782.2,
+      "daily_return_pct": 0.1564,
+      "daily_cost_inr": 0.0,
+      "total_cost_inr": 259.51,
+      "unallocated_fee_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 1130.32,
+      "cum_pnl_inr": 870.8,
+      "cum_return_pct": 0.1742,
+      "drawdown_pct": -0.0111,
+      "open_count": 4,
+      "closed_today_count": 0,
+      "rebalance_month": null,
+      "kill_switch_state": "ACTIVE",
+      "kill_switch_reason": null,
+      "kill_switch": {
+        "max_daily_loss_pct": 0.05,
+        "max_drawdown_pct": 0.25,
+        "max_data_staleness_days": 5,
+        "max_orders_per_day": 25,
+        "max_daily_turnover_frac": 2.5,
+        "event_pause": false
+      },
+      "benchmarks": {
+        "dev_val": {
+          "start_date": "2018-06-01",
+          "end_date": "2024-12-31",
+          "config_hash": "973c67223cc6",
+          "net_cagr": 0.25429589458839774,
+          "gross_cagr": 0.26005290182670704,
+          "excess_sharpe": 1.2834781567045477,
+          "max_dd": -0.188169352424579,
+          "ann_cost_drag_pct": 0.797446396245579,
+          "beta_to_nifty": 0.5161576538195431,
+          "dsr_prob": 0.6899719893492064,
+          "psr_prob": 0.9991528249659489,
+          "trials": 190,
+          "total_trades": 247
+        },
+        "vault": {
+          "start_date": "2025-01-01",
+          "end_date": "2026-11-18",
+          "config_hash": "973c67223cc6",
+          "net_cagr": 0.0919099967181729,
+          "gross_cagr": 0.09846610605861028,
+          "excess_sharpe": 0.32493750373099056,
+          "max_dd": -0.09075438552894821,
+          "ann_cost_drag_pct": 0.6332367175874314,
+          "beta_to_nifty": 0.6279449650158104,
+          "dsr_prob": 0.010689788968299717,
+          "psr_prob": 0.6697295131228044,
+          "trials": 195,
+          "total_trades": 90
+        }
+      },
+      "reconciliation": {
+        "strategy_id": "engine_7",
+        "reconcile_mode": "CLOUD_OPEN_FILL_AUDIT",
+        "generated_at_ist": "2026-12-04 18:46:17 IST",
+        "status": "CLOUD_AUDIT_OK",
+        "audit_window_start": "2026-12-02",
+        "audit_window_end": "2026-12-02",
+        "days_completed": 3,
+        "canary_target_days": 20,
+        "canary_progress_pct": 15.0,
+        "canary_min_fills": 10,
+        "canary_fills_completed": 4,
+        "canary_fills_progress_pct": 40.0,
+        "canary_ready": false,
+        "canary_blocking_reasons": [
+          "INSUFFICIENT_DAYS: 3/20",
+          "INSUFFICIENT_FILLS: 4/10"
+        ],
+        "paper_trades_count": 4,
+        "matched_bhavcopy_trades": 4,
+        "median_fill_drift_bps": 32.315,
+        "max_fill_drift_bps": 196.71,
+        "signed_adverse_slippage_bps": -47.355,
+        "median_adverse_slippage_bps": -14.335,
+        "notional_wtd_adverse_slippage_bps": -50.424,
+        "est_open_drift_inr": 610.6,
+        "session_date_audited": "2026-12-04",
+        "session_trades_matched": 0,
+        "session_median_drift_bps": null,
+        "session_wtd_adverse_slippage_bps": null,
+        "session_open_drift_inr": null,
+        "recent_fill_checks": [
+          {
+            "date": "2026-12-02",
+            "exec_time_ist": "09:20",
+            "symbol": "KOTAKBANK",
+            "side": "BUY",
+            "paper_price": 516.9,
+            "nse_open": 516.9,
+            "notional_inr": 31014.0,
+            "abs_drift_bps": 0.0,
+            "adverse_slippage_bps": 0.0,
+            "pnl_vs_open_inr": -0.0
+          },
+          {
+            "date": "2026-12-02",
+            "exec_time_ist": "09:20",
+            "symbol": "ANANDRATHI",
+            "side": "BUY",
+            "paper_price": 2435.0,
+            "nse_open": 2442.0,
+            "notional_inr": 29220.0,
+            "abs_drift_bps": 28.67,
+            "adverse_slippage_bps": -28.67,
+            "pnl_vs_open_inr": 84.0
+          },
+          {
+            "date": "2026-12-02",
+            "exec_time_ist": "09:20",
+            "symbol": "HAL",
+            "side": "BUY",
+            "paper_price": 5441.5,
+            "nse_open": 5422.0,
+            "notional_inr": 27207.5,
+            "abs_drift_bps": 35.96,
+            "adverse_slippage_bps": 35.96,
+            "pnl_vs_open_inr": -97.5
+          },
+          {
+            "date": "2026-12-02",
+            "exec_time_ist": "09:20",
+            "symbol": "ITCHOTELS",
+            "side": "BUY",
+            "paper_price": 196.85,
+            "nse_open": 200.8,
+            "notional_inr": 31102.3,
+            "abs_drift_bps": 196.71,
+            "adverse_slippage_bps": -196.71,
+            "pnl_vs_open_inr": 624.1
+          }
+        ]
+      }
+    }
+  ],
+  "strategy_lifecycle": [
+    {
+      "strategy_id": "engine_3",
+      "display_name": "Engine 3",
+      "status": "PAUSED",
+      "initial_capital_inr": 800000.0,
+      "promoted_at_ist": "2026-11-28 08:41:32 IST",
+      "status_updated_at_ist": "2026-11-29 23:20:55 IST",
+      "config_hash": "721130820244",
+      "benchmarks": {
+        "dev_val": {
+          "start_date": "2018-06-01",
+          "end_date": "2024-12-31",
+          "config_hash": "721130820244",
+          "net_cagr": 0.39820002664468657,
+          "gross_cagr": 0.4358923163031876,
+          "excess_sharpe": 1.4170280404627766,
+          "max_dd": -0.32080606813392054,
+          "ann_cost_drag_pct": 8.015183945427925,
+          "beta_to_nifty": 0.6960350148178474,
+          "dsr_prob": 0.8314439348277547,
+          "psr_prob": 0.9997343750083991,
+          "trials": 124,
+          "total_trades": 1080
+        },
+        "vault": {
+          "start_date": "2025-01-01",
+          "end_date": "2026-11-18",
+          "config_hash": "114acacac490",
+          "net_cagr": 0.09693093653232054,
+          "gross_cagr": 0.12848379252266806,
+          "excess_sharpe": 0.27134537718950624,
+          "max_dd": -0.29944257828185294,
+          "ann_cost_drag_pct": 2.6689903162606843,
+          "beta_to_nifty": 0.9872614915301661,
+          "dsr_prob": 0.04745769604511534,
+          "psr_prob": 0.6434575599749404,
+          "trials": 28,
+          "total_trades": 315
+        }
+      }
+    },
+    {
+      "strategy_id": "engine_4",
+      "display_name": "Engine 4",
+      "status": "RETIRED",
+      "initial_capital_inr": 800000.0,
+      "promoted_at_ist": "2026-11-28 08:41:32 IST",
+      "status_updated_at_ist": "2026-11-29 23:03:13 IST",
+      "config_hash": "dbd1fe2f5c81",
+      "benchmarks": {
+        "dev_val": {
+          "start_date": "2018-06-01",
+          "end_date": "2024-12-31",
+          "config_hash": "dbd1fe2f5c81",
+          "net_cagr": 0.1659499740585808,
+          "gross_cagr": 0.2017209905030073,
+          "excess_sharpe": 0.9642112587904198,
+          "max_dd": -0.14824252397323245,
+          "ann_cost_drag_pct": 5.459773440107251,
+          "beta_to_nifty": 0.32961244593081757,
+          "dsr_prob": 0.4566735240657276,
+          "psr_prob": 0.9930333152078827,
+          "trials": 109,
+          "total_trades": 250
+        },
+        "vault": {
+          "start_date": "2025-01-01",
+          "end_date": "2026-11-18",
+          "config_hash": "dbd1fe2f5c81",
+          "net_cagr": 0.11142944564418511,
+          "gross_cagr": 0.13926912695741844,
+          "excess_sharpe": 0.42368875552013413,
+          "max_dd": -0.15421119236313452,
+          "ann_cost_drag_pct": 2.9779201552029564,
+          "beta_to_nifty": 0.4518720784411391,
+          "dsr_prob": 0.03520474199771004,
+          "psr_prob": 0.7164870578766683,
+          "trials": 69,
+          "total_trades": 61
+        }
+      }
+    },
+    {
+      "strategy_id": "engine_5",
+      "display_name": "Engine 5",
+      "status": "RETIRED",
+      "initial_capital_inr": 500000.0,
+      "promoted_at_ist": "2026-11-29 22:26:00 IST",
+      "status_updated_at_ist": "2026-11-29 23:03:15 IST",
+      "config_hash": "46dc364c6a28",
+      "benchmarks": {
+        "dev_val": {
+          "start_date": "2018-06-01",
+          "end_date": "2024-12-31",
+          "config_hash": "46dc364c6a28",
+          "net_cagr": 0.23756662662294903,
+          "gross_cagr": 0.25981148748843896,
+          "excess_sharpe": 1.3355294276662644,
+          "max_dd": -0.2312682598301392,
+          "ann_cost_drag_pct": 4.224108312317739,
+          "beta_to_nifty": 0.19270214138387545,
+          "dsr_prob": 0.7681391484668919,
+          "psr_prob": 0.9995656452685479,
+          "trials": 141,
+          "total_trades": 526
+        },
+        "vault": {
+          "start_date": "2025-01-01",
+          "end_date": "2026-11-18",
+          "config_hash": "46dc364c6a28",
+          "net_cagr": 0.07130527478553628,
+          "gross_cagr": 0.09751060256243038,
+          "excess_sharpe": 0.17450876279886804,
+          "max_dd": -0.07001289181539583,
+          "ann_cost_drag_pct": 2.5172198625558218,
+          "beta_to_nifty": 0.2913722377600739,
+          "dsr_prob": 0.00784136392887621,
+          "psr_prob": 0.5937731844160619,
+          "trials": 143,
+          "total_trades": 197
+        }
+      }
+    }
+  ],
+  "unified_positions": [
+    {
+      "position_id": "engine_1:INE0VDM01015:2026-12-01:09:20",
+      "strategy_id": "engine_1",
+      "instrument_id": "INE0VDM01015",
+      "isin": "INE0VDM01015",
+      "symbol": "MEESHO",
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "direction": 1,
+      "qty": 152.0,
+      "avg_entry_price": 261.79998779296875,
+      "entry_date": "2026-12-01",
+      "entry_time": "09:20",
+      "last_price": 268.7,
+      "prev_close": 268.7,
+      "sl_price": null,
+      "tp_price": null,
+      "hold_days": 4,
+      "expiry_date": null,
+      "lot_size": null,
+      "margin_blocked_inr": 39793.59814453125,
+      "entry_cost_inr": 87.11519001165234,
+      "exit_cost_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 1048.8018554687483,
+      "gross_pnl_inr": 1048.8018554687483,
+      "total_cost_inr": 87.11519001165234,
+      "net_pnl_inr": 961.686665457096,
+      "net_bps": 241.66868800459517,
+      "exit_date": null,
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "status": "OPEN",
+      "metadata": {}
+    },
+    {
+      "position_id": "engine_1:INE552Z01027:2026-12-01:09:20",
+      "strategy_id": "engine_1",
+      "instrument_id": "INE552Z01027",
+      "isin": "INE552Z01027",
+      "symbol": "ABDL",
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "direction": 1,
+      "qty": 46.0,
+      "avg_entry_price": 860.9500122070312,
+      "entry_date": "2026-12-01",
+      "entry_time": "09:20",
+      "last_price": 876.1,
+      "prev_close": 876.1,
+      "sl_price": null,
+      "tp_price": null,
+      "hold_days": 4,
+      "expiry_date": null,
+      "lot_size": null,
+      "margin_blocked_inr": 39603.70056152344,
+      "entry_cost_inr": 86.69947078047363,
+      "exit_cost_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 696.8994384765635,
+      "gross_pnl_inr": 696.8994384765635,
+      "total_cost_inr": 86.69947078047363,
+      "net_pnl_inr": 610.19996769609,
+      "net_bps": 154.07650271169948,
+      "exit_date": null,
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "status": "OPEN",
+      "metadata": {}
+    },
+    {
+      "position_id": "engine_1:INE634S01028:2026-12-01:09:20",
+      "strategy_id": "engine_1",
+      "instrument_id": "INE634S01028",
+      "isin": "INE634S01028",
+      "symbol": "MANKIND",
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "direction": 1,
+      "qty": 14.0,
+      "avg_entry_price": 2740.60009765625,
+      "entry_date": "2026-12-01",
+      "entry_time": "09:20",
+      "last_price": 2750.0,
+      "prev_close": 2750.0,
+      "sl_price": null,
+      "tp_price": null,
+      "hold_days": 4,
+      "expiry_date": null,
+      "lot_size": null,
+      "margin_blocked_inr": 38368.4013671875,
+      "entry_cost_inr": 83.99518343141406,
+      "exit_cost_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 131.5986328125,
+      "gross_pnl_inr": 131.5986328125,
+      "total_cost_inr": 83.99518343141406,
+      "net_pnl_inr": 47.60344938108594,
+      "net_bps": 12.406941046492548,
+      "exit_date": null,
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "status": "OPEN",
+      "metadata": {}
+    },
+    {
+      "position_id": "engine_1:INE112L01020:2026-12-03:09:20",
+      "strategy_id": "engine_1",
+      "instrument_id": "INE112L01020",
+      "isin": "INE112L01020",
+      "symbol": "METROPOLIS",
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "direction": 1,
+      "qty": 64.0,
+      "avg_entry_price": 617.6500244140625,
+      "entry_date": "2026-12-03",
+      "entry_time": "09:20",
+      "last_price": 620.3,
+      "prev_close": 620.3,
+      "sl_price": null,
+      "tp_price": null,
+      "hold_days": 2,
+      "expiry_date": null,
+      "lot_size": null,
+      "margin_blocked_inr": 39529.6015625,
+      "entry_cost_inr": 86.5372550301875,
+      "exit_cost_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 169.5984374999971,
+      "gross_pnl_inr": 169.5984374999971,
+      "total_cost_inr": 86.5372550301875,
+      "net_pnl_inr": 83.0611824698096,
+      "net_bps": 21.012400628041263,
+      "exit_date": null,
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "status": "OPEN",
+      "metadata": {}
+    },
+    {
+      "position_id": "engine_1:INE0AQ201015:2026-12-03:09:20",
+      "strategy_id": "engine_1",
+      "instrument_id": "INE0AQ201015",
+      "isin": "INE0AQ201015",
+      "symbol": "THELEELA",
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "direction": 1,
+      "qty": 55.0,
+      "avg_entry_price": 713.6500244140625,
+      "entry_date": "2026-12-03",
+      "entry_time": "09:20",
+      "last_price": 690.6,
+      "prev_close": 690.6,
+      "sl_price": null,
+      "tp_price": null,
+      "hold_days": 2,
+      "expiry_date": null,
+      "lot_size": null,
+      "margin_blocked_inr": 39250.75134277344,
+      "entry_cost_inr": 85.92680282156739,
+      "exit_cost_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": -1267.7513427734361,
+      "gross_pnl_inr": -1267.7513427734361,
+      "total_cost_inr": 85.92680282156739,
+      "net_pnl_inr": -1353.6781455950036,
+      "net_bps": -344.8795498902553,
+      "exit_date": null,
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "status": "OPEN",
+      "metadata": {}
+    },
+    {
+      "position_id": "engine_1:INE0QPI01025:2026-12-04:09:20",
+      "strategy_id": "engine_1",
+      "instrument_id": "INE0QPI01025",
+      "isin": "INE0QPI01025",
+      "symbol": "SUDEEPPHRM",
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "direction": 1,
+      "qty": 27.0,
+      "avg_entry_price": 1452.800048828125,
+      "entry_date": "2026-12-04",
+      "entry_time": "09:20",
+      "last_price": 1479.0,
+      "prev_close": 1479.0,
+      "sl_price": null,
+      "tp_price": null,
+      "hold_days": 1,
+      "expiry_date": null,
+      "lot_size": null,
+      "margin_blocked_inr": 39225.601318359375,
+      "entry_cost_inr": 85.8717449917207,
+      "exit_cost_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 707.398681640625,
+      "gross_pnl_inr": 707.398681640625,
+      "total_cost_inr": 85.8717449917207,
+      "net_pnl_inr": 621.5269366489043,
+      "net_bps": 158.44930753375127,
+      "exit_date": null,
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "status": "OPEN",
+      "metadata": {}
+    },
+    {
+      "position_id": "engine_7:INE237A01036:2026-12-02:09:20",
+      "strategy_id": "engine_7",
+      "instrument_id": "INE237A01036",
+      "isin": "INE237A01036",
+      "symbol": "KOTAKBANK",
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "direction": 1,
+      "qty": 60.0,
+      "avg_entry_price": 516.9000244140625,
+      "entry_date": "2026-12-02",
+      "entry_time": "09:20",
+      "last_price": 529.95,
+      "prev_close": 529.95,
+      "sl_price": null,
+      "tp_price": null,
+      "hold_days": 3,
+      "expiry_date": null,
+      "lot_size": null,
+      "margin_blocked_inr": 31014.00146484375,
+      "entry_cost_inr": 67.89510767080078,
+      "exit_cost_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 782.9985351562527,
+      "gross_pnl_inr": 782.9985351562527,
+      "total_cost_inr": 67.89510767080078,
+      "net_pnl_inr": 715.1034274854519,
+      "net_bps": 230.57438373312291,
+      "exit_date": null,
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "status": "OPEN",
+      "metadata": {}
+    },
+    {
+      "position_id": "engine_7:INE463V01026:2026-12-02:09:20",
+      "strategy_id": "engine_7",
+      "instrument_id": "INE463V01026",
+      "isin": "INE463V01026",
+      "symbol": "ANANDRATHI",
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "direction": 1,
+      "qty": 12.0,
+      "avg_entry_price": 2435.0,
+      "entry_date": "2026-12-02",
+      "entry_time": "09:20",
+      "last_price": 2436.0,
+      "prev_close": 2436.0,
+      "sl_price": null,
+      "tp_price": null,
+      "hold_days": 3,
+      "expiry_date": null,
+      "lot_size": null,
+      "margin_blocked_inr": 29220.0,
+      "entry_cost_inr": 63.96772272,
+      "exit_cost_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 12.0,
+      "gross_pnl_inr": 12.0,
+      "total_cost_inr": 63.96772272,
+      "net_pnl_inr": -51.96772272,
+      "net_bps": -17.784983819301846,
+      "exit_date": null,
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "status": "OPEN",
+      "metadata": {}
+    },
+    {
+      "position_id": "engine_7:INE066F01020:2026-12-02:09:20",
+      "strategy_id": "engine_7",
+      "instrument_id": "INE066F01020",
+      "isin": "INE066F01020",
+      "symbol": "HAL",
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "direction": 1,
+      "qty": 5.0,
+      "avg_entry_price": 5441.5,
+      "entry_date": "2026-12-02",
+      "entry_time": "09:20",
+      "last_price": 5452.0,
+      "prev_close": 5452.0,
+      "sl_price": null,
+      "tp_price": null,
+      "hold_days": 3,
+      "expiry_date": null,
+      "lot_size": null,
+      "margin_blocked_inr": 27207.5,
+      "entry_cost_inr": 59.56200602,
+      "exit_cost_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 52.5,
+      "gross_pnl_inr": 52.5,
+      "total_cost_inr": 59.56200602,
+      "net_pnl_inr": -7.062006019999998,
+      "net_bps": -2.595610041348892,
+      "exit_date": null,
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "status": "OPEN",
+      "metadata": {}
+    },
+    {
+      "position_id": "engine_7:INE379A01028:2026-12-02:09:20",
+      "strategy_id": "engine_7",
+      "instrument_id": "INE379A01028",
+      "isin": "INE379A01028",
+      "symbol": "ITCHOTELS",
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "direction": 1,
+      "qty": 158.0,
+      "avg_entry_price": 196.85000610351562,
+      "entry_date": "2026-12-02",
+      "entry_time": "09:20",
+      "last_price": 198.64,
+      "prev_close": 198.64,
+      "sl_price": null,
+      "tp_price": null,
+      "hold_days": 3,
+      "expiry_date": null,
+      "lot_size": null,
+      "margin_blocked_inr": 31102.30096435547,
+      "entry_cost_inr": 68.08841081594385,
+      "exit_cost_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 282.8190356445291,
+      "gross_pnl_inr": 282.8190356445291,
+      "total_cost_inr": 68.08841081594385,
+      "net_pnl_inr": 214.73062482858523,
+      "net_bps": 69.04010898572278,
+      "exit_date": null,
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "status": "OPEN",
+      "metadata": {}
+    },
+    {
+      "position_id": "engine_2:RSST:2026-11-30:20:15",
+      "strategy_id": "engine_2",
+      "instrument_id": "RSST",
+      "isin": null,
+      "symbol": "RSST",
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "direction": 1,
+      "qty": 78.68857657630873,
+      "avg_entry_price": 3013.7410321826173,
+      "entry_date": "2026-11-30",
+      "entry_time": "20:15",
+      "last_price": 3034.7813415715646,
+      "prev_close": 3075.447810614016,
+      "sl_price": null,
+      "tp_price": null,
+      "hold_days": 5,
+      "expiry_date": null,
+      "lot_size": null,
+      "margin_blocked_inr": 237146.9919920656,
+      "entry_cost_inr": 419.0043415916689,
+      "exit_cost_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 1655.6319965414,
+      "gross_pnl_inr": 1655.6319965414,
+      "total_cost_inr": 419.0043415916689,
+      "net_pnl_inr": 1236.627654949731,
+      "net_bps": 52.14604008095983,
+      "exit_date": null,
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "status": "OPEN",
+      "metadata": {}
+    },
+    {
+      "position_id": "engine_2:GDE:2026-11-30:20:15",
+      "strategy_id": "engine_2",
+      "instrument_id": "GDE",
+      "isin": null,
+      "symbol": "GDE",
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "direction": 1,
+      "qty": 41.054358442992786,
+      "avg_entry_price": 4332.310885847168,
+      "entry_date": "2026-11-30",
+      "entry_time": "20:15",
+      "last_price": 4436.0512697875965,
+      "prev_close": 4462.56005859375,
+      "sl_price": null,
+      "tp_price": null,
+      "hold_days": 5,
+      "expiry_date": null,
+      "lot_size": null,
+      "margin_blocked_inr": 177860.24399404923,
+      "entry_cost_inr": 356.75325619375167,
+      "exit_cost_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": 4258.994907304053,
+      "gross_pnl_inr": 4258.994907304053,
+      "total_cost_inr": 356.75325619375167,
+      "net_pnl_inr": 3902.241651110302,
+      "net_bps": 219.39931957143054,
+      "exit_date": null,
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "status": "OPEN",
+      "metadata": {}
+    },
+    {
+      "position_id": "engine_2:DBMF_UCITS:2026-11-30:20:15",
+      "strategy_id": "engine_2",
+      "instrument_id": "DBMF_UCITS",
+      "isin": null,
+      "symbol": "DBMF_UCITS",
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "direction": 1,
+      "qty": 14.071379895426295,
+      "avg_entry_price": 12639.858017894905,
+      "entry_date": "2026-11-30",
+      "entry_time": "20:15",
+      "last_price": 12584.925129962154,
+      "prev_close": 12632.764219824225,
+      "sl_price": null,
+      "tp_price": null,
+      "hold_days": 5,
+      "expiry_date": null,
+      "lot_size": null,
+      "margin_blocked_inr": 177860.24399404923,
+      "entry_cost_inr": 356.75325619375167,
+      "exit_cost_inr": 0.0,
+      "realized_pnl_inr": 0.0,
+      "unrealized_pnl_inr": -772.9815348546227,
+      "gross_pnl_inr": -772.9815348546227,
+      "total_cost_inr": 356.75325619375167,
+      "net_pnl_inr": -1129.7347910483745,
+      "net_bps": -63.518117690548806,
+      "exit_date": null,
+      "exit_time": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "status": "OPEN",
+      "metadata": {}
+    }
+  ],
+  "recent_trades": [
+    {
+      "trade_id": "engine_1_20261204_0006_SUDEEPPHRM",
+      "strategy_id": "engine_1",
+      "trade_date": "2026-12-04",
+      "exec_time_ist": "09:20",
+      "symbol": "SUDEEPPHRM",
+      "side": "BUY",
+      "qty": 27.0,
+      "price": 1452.8,
+      "notional_inr": 39225.6,
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "cost_inr": 85.87,
+      "statutory_inr": 46.65,
+      "brokerage_gst_inr": 0.0,
+      "slippage_inr": 39.23,
+      "realized_pnl_inr": 0.0,
+      "reason": "EXECUTION"
+    },
+    {
+      "trade_id": "engine_1_20261203_0005_THELEELA",
+      "strategy_id": "engine_1",
+      "trade_date": "2026-12-03",
+      "exec_time_ist": "09:20",
+      "symbol": "THELEELA",
+      "side": "BUY",
+      "qty": 55.0,
+      "price": 713.65,
+      "notional_inr": 39250.75,
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "cost_inr": 85.93,
+      "statutory_inr": 46.68,
+      "brokerage_gst_inr": 0.0,
+      "slippage_inr": 39.25,
+      "realized_pnl_inr": 0.0,
+      "reason": "EXECUTION"
+    },
+    {
+      "trade_id": "engine_1_20261203_0004_METROPOLIS",
+      "strategy_id": "engine_1",
+      "trade_date": "2026-12-03",
+      "exec_time_ist": "09:20",
+      "symbol": "METROPOLIS",
+      "side": "BUY",
+      "qty": 64.0,
+      "price": 617.65,
+      "notional_inr": 39529.6,
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "cost_inr": 86.54,
+      "statutory_inr": 47.01,
+      "brokerage_gst_inr": 0.0,
+      "slippage_inr": 39.53,
+      "realized_pnl_inr": 0.0,
+      "reason": "EXECUTION"
+    },
+    {
+      "trade_id": "engine_7_20261202_0004_ITCHOTELS",
+      "strategy_id": "engine_7",
+      "trade_date": "2026-12-02",
+      "exec_time_ist": "09:20",
+      "symbol": "ITCHOTELS",
+      "side": "BUY",
+      "qty": 158.0,
+      "price": 196.85,
+      "notional_inr": 31102.3,
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "cost_inr": 68.09,
+      "statutory_inr": 36.99,
+      "brokerage_gst_inr": 0.0,
+      "slippage_inr": 31.1,
+      "realized_pnl_inr": 0.0,
+      "reason": "EXECUTION"
+    },
+    {
+      "trade_id": "engine_7_20261202_0003_HAL",
+      "strategy_id": "engine_7",
+      "trade_date": "2026-12-02",
+      "exec_time_ist": "09:20",
+      "symbol": "HAL",
+      "side": "BUY",
+      "qty": 5.0,
+      "price": 5441.5,
+      "notional_inr": 27207.5,
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "cost_inr": 59.56,
+      "statutory_inr": 32.35,
+      "brokerage_gst_inr": 0.0,
+      "slippage_inr": 27.21,
+      "realized_pnl_inr": 0.0,
+      "reason": "EXECUTION"
+    },
+    {
+      "trade_id": "engine_7_20261202_0002_ANANDRATHI",
+      "strategy_id": "engine_7",
+      "trade_date": "2026-12-02",
+      "exec_time_ist": "09:20",
+      "symbol": "ANANDRATHI",
+      "side": "BUY",
+      "qty": 12.0,
+      "price": 2435.0,
+      "notional_inr": 29220.0,
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "cost_inr": 63.97,
+      "statutory_inr": 34.75,
+      "brokerage_gst_inr": 0.0,
+      "slippage_inr": 29.22,
+      "realized_pnl_inr": 0.0,
+      "reason": "EXECUTION"
+    },
+    {
+      "trade_id": "engine_7_20261202_0001_KOTAKBANK",
+      "strategy_id": "engine_7",
+      "trade_date": "2026-12-02",
+      "exec_time_ist": "09:20",
+      "symbol": "KOTAKBANK",
+      "side": "BUY",
+      "qty": 60.0,
+      "price": 516.9,
+      "notional_inr": 31014.0,
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "cost_inr": 67.9,
+      "statutory_inr": 36.88,
+      "brokerage_gst_inr": 0.0,
+      "slippage_inr": 31.01,
+      "realized_pnl_inr": 0.0,
+      "reason": "EXECUTION"
+    },
+    {
+      "trade_id": "engine_1_20261201_0003_MANKIND",
+      "strategy_id": "engine_1",
+      "trade_date": "2026-12-01",
+      "exec_time_ist": "09:20",
+      "symbol": "MANKIND",
+      "side": "BUY",
+      "qty": 14.0,
+      "price": 2740.6001,
+      "notional_inr": 38368.4,
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "cost_inr": 84.0,
+      "statutory_inr": 45.63,
+      "brokerage_gst_inr": 0.0,
+      "slippage_inr": 38.37,
+      "realized_pnl_inr": 0.0,
+      "reason": "EXECUTION"
+    },
+    {
+      "trade_id": "engine_1_20261201_0002_ABDL",
+      "strategy_id": "engine_1",
+      "trade_date": "2026-12-01",
+      "exec_time_ist": "09:20",
+      "symbol": "ABDL",
+      "side": "BUY",
+      "qty": 46.0,
+      "price": 860.95,
+      "notional_inr": 39603.7,
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "cost_inr": 86.7,
+      "statutory_inr": 47.1,
+      "brokerage_gst_inr": 0.0,
+      "slippage_inr": 39.6,
+      "realized_pnl_inr": 0.0,
+      "reason": "EXECUTION"
+    },
+    {
+      "trade_id": "engine_1_20261201_0001_MEESHO",
+      "strategy_id": "engine_1",
+      "trade_date": "2026-12-01",
+      "exec_time_ist": "09:20",
+      "symbol": "MEESHO",
+      "side": "BUY",
+      "qty": 152.0,
+      "price": 261.8,
+      "notional_inr": 39793.6,
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "cost_inr": 87.12,
+      "statutory_inr": 47.32,
+      "brokerage_gst_inr": 0.0,
+      "slippage_inr": 39.79,
+      "realized_pnl_inr": 0.0,
+      "reason": "EXECUTION"
+    },
+    {
+      "trade_id": "engine_2_20261130_0003_DBMFUCITS",
+      "strategy_id": "engine_2",
+      "trade_date": "2026-11-30",
+      "exec_time_ist": "20:15",
+      "symbol": "DBMF_UCITS",
+      "side": "BUY",
+      "qty": 14.0714,
+      "price": 12639.858,
+      "notional_inr": 177860.24,
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "cost_inr": 356.75,
+      "statutory_inr": 8.89,
+      "brokerage_gst_inr": 170.0,
+      "slippage_inr": 177.86,
+      "realized_pnl_inr": 0.0,
+      "reason": "EXECUTION"
+    },
+    {
+      "trade_id": "engine_2_20261130_0002_GDE",
+      "strategy_id": "engine_2",
+      "trade_date": "2026-11-30",
+      "exec_time_ist": "20:15",
+      "symbol": "GDE",
+      "side": "BUY",
+      "qty": 41.0544,
+      "price": 4332.3109,
+      "notional_inr": 177860.24,
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "cost_inr": 356.75,
+      "statutory_inr": 8.89,
+      "brokerage_gst_inr": 170.0,
+      "slippage_inr": 177.86,
+      "realized_pnl_inr": 0.0,
+      "reason": "EXECUTION"
+    },
+    {
+      "trade_id": "engine_2_20261130_0001_RSST",
+      "strategy_id": "engine_2",
+      "trade_date": "2026-11-30",
+      "exec_time_ist": "20:15",
+      "symbol": "RSST",
+      "side": "BUY",
+      "qty": 78.6886,
+      "price": 3013.741,
+      "notional_inr": 237146.99,
+      "segment": "PORTFOLIO",
+      "sleeve": "ALLOC",
+      "cost_inr": 419.0,
+      "statutory_inr": 11.86,
+      "brokerage_gst_inr": 170.0,
+      "slippage_inr": 237.15,
+      "realized_pnl_inr": 0.0,
+      "reason": "EXECUTION"
+    }
+  ],
+  "intraday_curve": [
+    {
+      "time": "09:20",
+      "combined_pnl_inr": 4818.06,
+      "by_strategy": {
+        "engine_1": 915.25,
+        "engine_7": -106.32,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "09:25",
+      "combined_pnl_inr": 5358.68,
+      "by_strategy": {
+        "engine_1": 1349.1,
+        "engine_7": 0.45,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "09:30",
+      "combined_pnl_inr": 6144.73,
+      "by_strategy": {
+        "engine_1": 1831.25,
+        "engine_7": 304.34,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "09:35",
+      "combined_pnl_inr": 6097.58,
+      "by_strategy": {
+        "engine_1": 1965.0,
+        "engine_7": 123.45,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "09:40",
+      "combined_pnl_inr": 5953.22,
+      "by_strategy": {
+        "engine_1": 2004.8,
+        "engine_7": -60.72,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "09:45",
+      "combined_pnl_inr": 6456.44,
+      "by_strategy": {
+        "engine_1": 2456.5,
+        "engine_7": -9.19,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "09:50",
+      "combined_pnl_inr": 5645.55,
+      "by_strategy": {
+        "engine_1": 1551.05,
+        "engine_7": 85.37,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "09:55",
+      "combined_pnl_inr": 4558.86,
+      "by_strategy": {
+        "engine_1": 518.35,
+        "engine_7": 31.38,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "10:00",
+      "combined_pnl_inr": 4785.76,
+      "by_strategy": {
+        "engine_1": 789.5,
+        "engine_7": -12.87,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "10:05",
+      "combined_pnl_inr": 2865.3,
+      "by_strategy": {
+        "engine_1": -640.8,
+        "engine_7": -503.04,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "10:10",
+      "combined_pnl_inr": 4928.9,
+      "by_strategy": {
+        "engine_1": 394.0,
+        "engine_7": 525.76,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "10:15",
+      "combined_pnl_inr": 4841.58,
+      "by_strategy": {
+        "engine_1": 270.8,
+        "engine_7": 561.64,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "10:20",
+      "combined_pnl_inr": 4745.97,
+      "by_strategy": {
+        "engine_1": -68.95,
+        "engine_7": 805.78,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "10:25",
+      "combined_pnl_inr": 4871.72,
+      "by_strategy": {
+        "engine_1": 242.9,
+        "engine_7": 619.69,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "10:30",
+      "combined_pnl_inr": 4878.0,
+      "by_strategy": {
+        "engine_1": 239.5,
+        "engine_7": 629.37,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "10:35",
+      "combined_pnl_inr": 4383.82,
+      "by_strategy": {
+        "engine_1": -350.2,
+        "engine_7": 724.88,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "10:40",
+      "combined_pnl_inr": 5111.45,
+      "by_strategy": {
+        "engine_1": 84.8,
+        "engine_7": 1017.52,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "10:45",
+      "combined_pnl_inr": 4900.97,
+      "by_strategy": {
+        "engine_1": -0.35,
+        "engine_7": 892.18,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "10:50",
+      "combined_pnl_inr": 5060.98,
+      "by_strategy": {
+        "engine_1": 83.8,
+        "engine_7": 968.05,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "10:55",
+      "combined_pnl_inr": 5260.37,
+      "by_strategy": {
+        "engine_1": 370.75,
+        "engine_7": 880.49,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "11:00",
+      "combined_pnl_inr": 5152.18,
+      "by_strategy": {
+        "engine_1": 273.7,
+        "engine_7": 869.35,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "11:05",
+      "combined_pnl_inr": 4723.01,
+      "by_strategy": {
+        "engine_1": 37.55,
+        "engine_7": 676.33,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "11:10",
+      "combined_pnl_inr": 4826.48,
+      "by_strategy": {
+        "engine_1": 28.6,
+        "engine_7": 788.75,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "11:15",
+      "combined_pnl_inr": 5105.44,
+      "by_strategy": {
+        "engine_1": 322.6,
+        "engine_7": 773.71,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "11:20",
+      "combined_pnl_inr": 5238.33,
+      "by_strategy": {
+        "engine_1": 366.15,
+        "engine_7": 863.04,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "11:25",
+      "combined_pnl_inr": 5004.5,
+      "by_strategy": {
+        "engine_1": 23.6,
+        "engine_7": 971.77,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "11:30",
+      "combined_pnl_inr": 4897.03,
+      "by_strategy": {
+        "engine_1": 10.55,
+        "engine_7": 877.34,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "11:35",
+      "combined_pnl_inr": 4512.39,
+      "by_strategy": {
+        "engine_1": -327.05,
+        "engine_7": 830.31,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "11:40",
+      "combined_pnl_inr": 4539.55,
+      "by_strategy": {
+        "engine_1": -200.35,
+        "engine_7": 730.77,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "11:45",
+      "combined_pnl_inr": 4086.96,
+      "by_strategy": {
+        "engine_1": -472.4,
+        "engine_7": 550.22,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "11:50",
+      "combined_pnl_inr": 3823.82,
+      "by_strategy": {
+        "engine_1": -705.2,
+        "engine_7": 519.88,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "11:55",
+      "combined_pnl_inr": 3869.27,
+      "by_strategy": {
+        "engine_1": -675.15,
+        "engine_7": 535.29,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "12:00",
+      "combined_pnl_inr": 3308.69,
+      "by_strategy": {
+        "engine_1": -1136.75,
+        "engine_7": 436.3,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "12:05",
+      "combined_pnl_inr": 3628.95,
+      "by_strategy": {
+        "engine_1": -968.65,
+        "engine_7": 588.47,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "12:10",
+      "combined_pnl_inr": 3231.34,
+      "by_strategy": {
+        "engine_1": -1263.55,
+        "engine_7": 485.76,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "12:15",
+      "combined_pnl_inr": 3656.35,
+      "by_strategy": {
+        "engine_1": -1004.95,
+        "engine_7": 652.16,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "12:20",
+      "combined_pnl_inr": 3572.07,
+      "by_strategy": {
+        "engine_1": -1048.75,
+        "engine_7": 611.68,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "12:25",
+      "combined_pnl_inr": 3432.53,
+      "by_strategy": {
+        "engine_1": -1216.01,
+        "engine_7": 639.4,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "12:30",
+      "combined_pnl_inr": 3706.32,
+      "by_strategy": {
+        "engine_1": -882.0,
+        "engine_7": 579.19,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "12:35",
+      "combined_pnl_inr": 3642.16,
+      "by_strategy": {
+        "engine_1": -897.7,
+        "engine_7": 530.73,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "12:40",
+      "combined_pnl_inr": 3634.53,
+      "by_strategy": {
+        "engine_1": -932.85,
+        "engine_7": 558.24,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "12:45",
+      "combined_pnl_inr": 3901.05,
+      "by_strategy": {
+        "engine_1": -654.65,
+        "engine_7": 546.56,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "12:50",
+      "combined_pnl_inr": 4063.85,
+      "by_strategy": {
+        "engine_1": -418.05,
+        "engine_7": 472.76,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "12:55",
+      "combined_pnl_inr": 4213.62,
+      "by_strategy": {
+        "engine_1": -405.6,
+        "engine_7": 610.08,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "13:00",
+      "combined_pnl_inr": 4351.32,
+      "by_strategy": {
+        "engine_1": -331.7,
+        "engine_7": 673.88,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "13:05",
+      "combined_pnl_inr": 4296.23,
+      "by_strategy": {
+        "engine_1": -294.35,
+        "engine_7": 581.45,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "13:10",
+      "combined_pnl_inr": 4516.21,
+      "by_strategy": {
+        "engine_1": -166.85,
+        "engine_7": 673.92,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "13:15",
+      "combined_pnl_inr": 4624.88,
+      "by_strategy": {
+        "engine_1": -203.75,
+        "engine_7": 819.5,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "13:20",
+      "combined_pnl_inr": 4463.15,
+      "by_strategy": {
+        "engine_1": -318.25,
+        "engine_7": 772.26,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "13:25",
+      "combined_pnl_inr": 4186.23,
+      "by_strategy": {
+        "engine_1": -533.65,
+        "engine_7": 710.74,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "13:30",
+      "combined_pnl_inr": 4160.7,
+      "by_strategy": {
+        "engine_1": -465.3,
+        "engine_7": 616.86,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "13:35",
+      "combined_pnl_inr": 4354.32,
+      "by_strategy": {
+        "engine_1": -267.4,
+        "engine_7": 612.58,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "13:40",
+      "combined_pnl_inr": 4598.61,
+      "by_strategy": {
+        "engine_1": -24.75,
+        "engine_7": 614.23,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "13:45",
+      "combined_pnl_inr": 4674.82,
+      "by_strategy": {
+        "engine_1": 2.6,
+        "engine_7": 663.08,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "13:50",
+      "combined_pnl_inr": 5005.01,
+      "by_strategy": {
+        "engine_1": 291.89,
+        "engine_7": 703.98,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "13:55",
+      "combined_pnl_inr": 5371.54,
+      "by_strategy": {
+        "engine_1": 598.1,
+        "engine_7": 764.31,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "14:00",
+      "combined_pnl_inr": 5359.96,
+      "by_strategy": {
+        "engine_1": 690.4,
+        "engine_7": 660.42,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "14:05",
+      "combined_pnl_inr": 5585.26,
+      "by_strategy": {
+        "engine_1": 816.3,
+        "engine_7": 759.82,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "14:10",
+      "combined_pnl_inr": 5677.76,
+      "by_strategy": {
+        "engine_1": 785.1,
+        "engine_7": 883.53,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "14:15",
+      "combined_pnl_inr": 5709.02,
+      "by_strategy": {
+        "engine_1": 859.6,
+        "engine_7": 840.29,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "14:20",
+      "combined_pnl_inr": 5635.96,
+      "by_strategy": {
+        "engine_1": 819.7,
+        "engine_7": 807.12,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "14:25",
+      "combined_pnl_inr": 5582.03,
+      "by_strategy": {
+        "engine_1": 882.65,
+        "engine_7": 690.24,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "14:30",
+      "combined_pnl_inr": 5452.26,
+      "by_strategy": {
+        "engine_1": 852.5,
+        "engine_7": 590.62,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "14:35",
+      "combined_pnl_inr": 5378.48,
+      "by_strategy": {
+        "engine_1": 778.1,
+        "engine_7": 591.24,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "14:40",
+      "combined_pnl_inr": 5413.34,
+      "by_strategy": {
+        "engine_1": 739.7,
+        "engine_7": 664.5,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "14:45",
+      "combined_pnl_inr": 5488.92,
+      "by_strategy": {
+        "engine_1": 750.6,
+        "engine_7": 729.19,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "14:50",
+      "combined_pnl_inr": 5691.74,
+      "by_strategy": {
+        "engine_1": 880.9,
+        "engine_7": 801.7,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "14:55",
+      "combined_pnl_inr": 5533.05,
+      "by_strategy": {
+        "engine_1": 677.65,
+        "engine_7": 846.26,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "15:00",
+      "combined_pnl_inr": 5365.5,
+      "by_strategy": {
+        "engine_1": 683.8,
+        "engine_7": 672.56,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "15:05",
+      "combined_pnl_inr": 5695.47,
+      "by_strategy": {
+        "engine_1": 963.25,
+        "engine_7": 723.09,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "15:10",
+      "combined_pnl_inr": 5806.35,
+      "by_strategy": {
+        "engine_1": 950.95,
+        "engine_7": 846.26,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "15:15",
+      "combined_pnl_inr": 5839.67,
+      "by_strategy": {
+        "engine_1": 901.55,
+        "engine_7": 928.98,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "15:20",
+      "combined_pnl_inr": 5859.01,
+      "by_strategy": {
+        "engine_1": 974.75,
+        "engine_7": 875.12,
+        "engine_2": 4009.13
+      }
+    },
+    {
+      "time": "15:25",
+      "combined_pnl_inr": 6180.67,
+      "by_strategy": {
+        "engine_1": 1119.45,
+        "engine_7": 1052.08,
+        "engine_2": 4009.13
+      }
+    }
+  ],
+  "scanners": [
+    {
+      "strategy_id": "engine_1",
+      "title": "Engine 1 \u2014 Live Allocation",
+      "subtitle": "T-1 (2026-12-03) breakouts >= \u20b910Cr ADV, >= 2.0x Tov, >= 40% Dlv",
+      "columns": [
+        {
+          "key": "symbol",
+          "label": "Symbol",
+          "fmt": "symbol"
+        },
+        {
+          "key": "status",
+          "label": "State",
+          "fmt": "badge"
+        },
+        {
+          "key": "close",
+          "label": "T-1 Close",
+          "fmt": "inr"
+        },
+        {
+          "key": "gain_pct",
+          "label": "Gain / Brk%",
+          "fmt": "pct"
+        },
+        {
+          "key": "units",
+          "label": "Units",
+          "fmt": "num"
+        },
+        {
+          "key": "tov_mult",
+          "label": "Tov/ADV",
+          "fmt": "num"
+        },
+        {
+          "key": "dlv_pct",
+          "label": "Deliv%",
+          "fmt": "pct"
+        },
+        {
+          "key": "score",
+          "label": "Score",
+          "fmt": "num"
+        }
+      ],
+      "rows": [
+        {
+          "symbol": "MEESHO",
+          "status": "PROBE",
+          "close": 264.8,
+          "gain_pct": 0.3,
+          "units": 1,
+          "tov_mult": 1.03,
+          "dlv_pct": 34.5,
+          "score": null
+        },
+        {
+          "symbol": "ABDL",
+          "status": "PROBE",
+          "close": 898.1,
+          "gain_pct": 4.6,
+          "units": 1,
+          "tov_mult": 0.92,
+          "dlv_pct": 54.5,
+          "score": null
+        },
+        {
+          "symbol": "MANKIND",
+          "status": "PROBE",
+          "close": 2735.0,
+          "gain_pct": -0.4,
+          "units": 1,
+          "tov_mult": 1.16,
+          "dlv_pct": 67.8,
+          "score": null
+        },
+        {
+          "symbol": "METROPOLIS",
+          "status": "PROBE",
+          "close": 625.7,
+          "gain_pct": 1.7,
+          "units": 1,
+          "tov_mult": 1.67,
+          "dlv_pct": 49.6,
+          "score": null
+        },
+        {
+          "symbol": "THELEELA",
+          "status": "PROBE",
+          "close": 690.0,
+          "gain_pct": -4.4,
+          "units": 1,
+          "tov_mult": 1.15,
+          "dlv_pct": 52.6,
+          "score": null
+        },
+        {
+          "symbol": "SUDEEPPHRM",
+          "status": "ENTER",
+          "close": 1441.3,
+          "gain_pct": 6.7,
+          "units": 0,
+          "tov_mult": 2.6,
+          "dlv_pct": 41.6,
+          "score": 1.08
+        }
+      ],
+      "meta_badges": [
+        {
+          "label": "T-1",
+          "value": "2026-12-03"
+        },
+        {
+          "label": "Breadth50",
+          "value": "56.1%"
+        },
+        {
+          "label": "Slots",
+          "value": "6/12"
+        },
+        {
+          "label": "Winners",
+          "value": "0"
+        },
+        {
+          "label": "Regime",
+          "value": "RISK_ON"
+        }
+      ]
+    },
+    {
+      "strategy_id": "engine_2",
+      "title": "Engine 2 \u2014 Live Allocation",
+      "subtitle": "USD/INR = Rs 92.96 (2026-12-04) \u00b7 Next Check in 59d",
+      "columns": [
+        {
+          "key": "symbol",
+          "label": "Sleeve",
+          "fmt": "symbol"
+        },
+        {
+          "key": "ibkr_ticker",
+          "label": "Ticker",
+          "fmt": "text"
+        },
+        {
+          "key": "usd_px",
+          "label": "USD Px",
+          "fmt": "num"
+        },
+        {
+          "key": "inr_px",
+          "label": "INR Px",
+          "fmt": "inr"
+        },
+        {
+          "key": "cur_wt_pct",
+          "label": "Cur Wt %",
+          "fmt": "num"
+        },
+        {
+          "key": "tgt_wt_pct",
+          "label": "Tgt Wt %",
+          "fmt": "num"
+        },
+        {
+          "key": "drift_pct",
+          "label": "Drift %",
+          "fmt": "pct"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "fmt": "badge"
+        }
+      ],
+      "rows": [
+        {
+          "symbol": "RSST",
+          "ibkr_ticker": "RSST",
+          "usd_px": 32.65,
+          "inr_px": 3034.78,
+          "cur_wt_pct": 39.9,
+          "tgt_wt_pct": 40.0,
+          "drift_pct": -0.1,
+          "status": "HOLD_LTCG"
+        },
+        {
+          "symbol": "GDE",
+          "ibkr_ticker": "GDE",
+          "usd_px": 47.72,
+          "inr_px": 4436.05,
+          "cur_wt_pct": 30.5,
+          "tgt_wt_pct": 30.0,
+          "drift_pct": 0.5,
+          "status": "HOLD_LTCG"
+        },
+        {
+          "symbol": "DBMF_UCITS",
+          "ibkr_ticker": "DBMF.L",
+          "usd_px": 135.38,
+          "inr_px": 12584.93,
+          "cur_wt_pct": 29.6,
+          "tgt_wt_pct": 30.0,
+          "drift_pct": -0.4,
+          "status": "HOLD_LTCG"
+        }
+      ],
+      "meta_badges": [
+        {
+          "label": "USD/INR",
+          "value": "Rs 92.96"
+        },
+        {
+          "label": "Next Check",
+          "value": "In 59d"
+        }
+      ]
+    },
+    {
+      "strategy_id": "engine_6",
+      "title": "Engine 6 \u2014 Live Allocation",
+      "subtitle": "T-1 (2026-12-03) [0,+5]d 15:15 IST filings | Ret >= +2.0%, CLV >= 0.60, Tov >= 1.8x, Dlv >= 35%, Max 2/Sector",
+      "columns": [
+        {
+          "key": "symbol",
+          "label": "Symbol",
+          "fmt": "symbol"
+        },
+        {
+          "key": "status",
+          "label": "State",
+          "fmt": "badge"
+        },
+        {
+          "key": "close",
+          "label": "T-1 Close",
+          "fmt": "inr"
+        },
+        {
+          "key": "gain_pct",
+          "label": "Gain / Ret1d",
+          "fmt": "pct"
+        },
+        {
+          "key": "fil_d",
+          "label": "Fil+d",
+          "fmt": "num"
+        },
+        {
+          "key": "tov_mult",
+          "label": "Tov/ADV",
+          "fmt": "num"
+        },
+        {
+          "key": "dlv_pct",
+          "label": "Deliv%",
+          "fmt": "pct"
+        },
+        {
+          "key": "clv",
+          "label": "CLV",
+          "fmt": "num"
+        },
+        {
+          "key": "sector",
+          "label": "Sector",
+          "fmt": "text"
+        }
+      ],
+      "rows": [],
+      "meta_badges": [
+        {
+          "label": "T-1",
+          "value": "2026-12-03"
+        },
+        {
+          "label": "VIX",
+          "value": "15.3"
+        },
+        {
+          "label": "Cands",
+          "value": "0"
+        },
+        {
+          "label": "Slots",
+          "value": "0/10"
+        },
+        {
+          "label": "Regime",
+          "value": "RISK_ON"
+        }
+      ]
+    },
+    {
+      "strategy_id": "engine_7",
+      "title": "Engine 7 \u2014 Live Allocation",
+      "subtitle": "T-1 (2026-12-03) 2-Pillar (60/40) Fin/Non-Fin Peer Rank | 16 Slots / 4 Staggered Annual Tranches | LTCG Cliff >= 367d",
+      "columns": [
+        {
+          "key": "symbol",
+          "label": "Symbol",
+          "fmt": "symbol"
+        },
+        {
+          "key": "status",
+          "label": "State",
+          "fmt": "badge"
+        },
+        {
+          "key": "tranche",
+          "label": "Cohort",
+          "fmt": "text"
+        },
+        {
+          "key": "close",
+          "label": "T-1 Close",
+          "fmt": "inr"
+        },
+        {
+          "key": "gain_pct",
+          "label": "Open Gain",
+          "fmt": "pct"
+        },
+        {
+          "key": "score",
+          "label": "Score",
+          "fmt": "num"
+        },
+        {
+          "key": "rank_pct",
+          "label": "Top%",
+          "fmt": "pct"
+        },
+        {
+          "key": "hold_d",
+          "label": "Hold(d)",
+          "fmt": "num"
+        },
+        {
+          "key": "sector",
+          "label": "Sector/Cap",
+          "fmt": "text"
+        }
+      ],
+      "rows": [
+        {
+          "symbol": "KOTAKBANK",
+          "status": "HOLD",
+          "tranche": "T0",
+          "close": 517.35,
+          "gain_pct": 0.1,
+          "score": 84.7,
+          "rank_pct": 0.3,
+          "hold_d": 2,
+          "sector": "NIFTY FINANCIAL SERVICES"
+        },
+        {
+          "symbol": "ANANDRATHI",
+          "status": "HOLD",
+          "tranche": "T0",
+          "close": 2425.0,
+          "gain_pct": -0.7,
+          "score": 83.0,
+          "rank_pct": 0.9,
+          "hold_d": 2,
+          "sector": "NIFTY FINANCIAL SERVICES"
+        },
+        {
+          "symbol": "HAL",
+          "status": "HOLD",
+          "tranche": "T0",
+          "close": 5470.0,
+          "gain_pct": 0.9,
+          "score": 83.8,
+          "rank_pct": 0.4,
+          "hold_d": 2,
+          "sector": "NIFTY INFRASTRUCTURE"
+        },
+        {
+          "symbol": "ITCHOTELS",
+          "status": "HOLD",
+          "tranche": "T0",
+          "close": 198.74,
+          "gain_pct": -1.0,
+          "score": 80.6,
+          "rank_pct": 1.9,
+          "hold_d": 2,
+          "sector": "NIFTY INDIA CONSUMPTION"
+        },
+        {
+          "symbol": "BEL",
+          "status": "WATCH",
+          "tranche": "-",
+          "close": 424.2,
+          "gain_pct": null,
+          "score": 84.8,
+          "rank_pct": 0.1,
+          "hold_d": null,
+          "sector": "NIFTY INFRASTRUCTURE"
+        },
+        {
+          "symbol": "GROWW",
+          "status": "WATCH",
+          "tranche": "-",
+          "close": 229.57,
+          "gain_pct": null,
+          "score": 83.4,
+          "rank_pct": 0.6,
+          "hold_d": null,
+          "sector": "NIFTY FINANCIAL SERVICES"
+        },
+        {
+          "symbol": "DIVISLAB",
+          "status": "WATCH",
+          "tranche": "-",
+          "close": 12681.0,
+          "gain_pct": null,
+          "score": 83.1,
+          "rank_pct": 0.7,
+          "hold_d": null,
+          "sector": "NIFTY PHARMA"
+        },
+        {
+          "symbol": "KAJARIACER",
+          "status": "WATCH",
+          "tranche": "-",
+          "close": 1249.1,
+          "gain_pct": null,
+          "score": 82.4,
+          "rank_pct": 1.0,
+          "hold_d": null,
+          "sector": "NIFTY INDIA CONSUMPTION"
+        },
+        {
+          "symbol": "IIFLCAPS",
+          "status": "WATCH",
+          "tranche": "-",
+          "close": 347.2,
+          "gain_pct": null,
+          "score": 82.1,
+          "rank_pct": 1.2,
+          "hold_d": null,
+          "sector": "NIFTY FINANCIAL SERVICES"
+        },
+        {
+          "symbol": "FINEORG",
+          "status": "WATCH",
+          "tranche": "-",
+          "close": 5989.5,
+          "gain_pct": null,
+          "score": 81.3,
+          "rank_pct": 1.3,
+          "hold_d": null,
+          "sector": "UNMAPPED"
+        },
+        {
+          "symbol": "SIGNATURE",
+          "status": "WATCH",
+          "tranche": "-",
+          "close": 858.8,
+          "gain_pct": null,
+          "score": 80.8,
+          "rank_pct": 1.4,
+          "hold_d": null,
+          "sector": "NIFTY REALTY"
+        },
+        {
+          "symbol": "LALPATHLAB",
+          "status": "WATCH",
+          "tranche": "-",
+          "close": 1992.9,
+          "gain_pct": null,
+          "score": 80.6,
+          "rank_pct": 1.6,
+          "hold_d": null,
+          "sector": "NIFTY PHARMA"
+        },
+        {
+          "symbol": "TFCILTD",
+          "status": "WATCH",
+          "tranche": "-",
+          "close": 174.56,
+          "gain_pct": null,
+          "score": 80.6,
+          "rank_pct": 1.7,
+          "hold_d": null,
+          "sector": "UNMAPPED"
+        },
+        {
+          "symbol": "GESHIP",
+          "status": "WATCH",
+          "tranche": "-",
+          "close": 1647.0,
+          "gain_pct": null,
+          "score": 80.3,
+          "rank_pct": 2.0,
+          "hold_d": null,
+          "sector": "NIFTY SERVICES SECTOR"
+        },
+        {
+          "symbol": "AUROPHARMA",
+          "status": "WATCH",
+          "tranche": "-",
+          "close": 1878.4,
+          "gain_pct": null,
+          "score": 80.3,
+          "rank_pct": 2.2,
+          "hold_d": null,
+          "sector": "NIFTY PHARMA"
+        },
+        {
+          "symbol": "EICHERMOT",
+          "status": "WATCH",
+          "tranche": "-",
+          "close": 8172.0,
+          "gain_pct": null,
+          "score": 79.7,
+          "rank_pct": 2.3,
+          "hold_d": null,
+          "sector": "NIFTY AUTO"
+        },
+        {
+          "symbol": "INDHOTEL",
+          "status": "WATCH",
+          "tranche": "-",
+          "close": 901.9,
+          "gain_pct": null,
+          "score": 79.5,
+          "rank_pct": 2.5,
+          "hold_d": null,
+          "sector": "NIFTY INDIA CONSUMPTION"
+        },
+        {
+          "symbol": "ANTHEM",
+          "status": "WATCH",
+          "tranche": "-",
+          "close": 1021.1,
+          "gain_pct": null,
+          "score": 79.3,
+          "rank_pct": 2.6,
+          "hold_d": null,
+          "sector": "NIFTY PHARMA"
+        },
+        {
+          "symbol": "CDSL",
+          "status": "WATCH",
+          "tranche": "-",
+          "close": 1430.3,
+          "gain_pct": null,
+          "score": 78.9,
+          "rank_pct": 2.8,
+          "hold_d": null,
+          "sector": "NIFTY FINANCIAL SERVICES"
+        },
+        {
+          "symbol": "GLAND",
+          "status": "WATCH",
+          "tranche": "-",
+          "close": 3471.8,
+          "gain_pct": null,
+          "score": 78.8,
+          "rank_pct": 2.9,
+          "hold_d": null,
+          "sector": "NIFTY PHARMA"
+        }
+      ],
+      "meta_badges": [
+        {
+          "label": "T-1",
+          "value": "2026-12-03"
+        },
+        {
+          "label": "VIX",
+          "value": "15.3"
+        },
+        {
+          "label": "Shield",
+          "value": "OFF"
+        },
+        {
+          "label": "Tranches",
+          "value": "1/4"
+        },
+        {
+          "label": "Slots",
+          "value": "4/16"
+        },
+        {
+          "label": "Ranked",
+          "value": "357"
+        }
+      ]
+    }
+  ],
+  "daily_paper_report": {
+    "ledger": [
+      {
+        "date": "2026-11-30",
+        "market_holiday": false,
+        "regime": "UNKNOWN",
+        "nifty_tri_ret": 0.021219,
+        "vix_lag1": 16.55,
+        "missed_windows_count": 0,
+        "combined_initial_inr": 1100000.0,
+        "combined_equity_inr": 1092867.49,
+        "combined_day_pnl_inr": -7132.51,
+        "combined_cum_pnl_inr": -7132.51,
+        "combined_cost_inr": 7132.51,
+        "strategies": {
+          "engine_1": {
+            "equity_inr": 500000.0,
+            "initial_capital_inr": 500000.0,
+            "start_equity_inr": 500000.0,
+            "day_pnl_inr": 0.0,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": 0.0,
+            "day_return": 0.0,
+            "cum_pnl_inr": 0.0,
+            "cum_return_pct": 0.0,
+            "trades_count": 0,
+            "open_count": 0,
+            "closed_today_count": 0,
+            "turnover_inr": 0.0,
+            "cost_inr": 0.0,
+            "gross_exposure": 0.0,
+            "drawdown_pct": 0.0,
+            "kill_switch_state": "ACTIVE"
+          },
+          "engine_2": {
+            "equity_inr": 592867.49,
+            "initial_capital_inr": 600000.0,
+            "start_equity_inr": 600000.0,
+            "day_pnl_inr": -7132.51,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": 0.0,
+            "day_return": -0.011887518089965257,
+            "cum_pnl_inr": -7132.51,
+            "cum_return_pct": -1.1888,
+            "trades_count": 3,
+            "open_count": 3,
+            "closed_today_count": 0,
+            "turnover_inr": 592867.48,
+            "cost_inr": 7132.51,
+            "gross_exposure": 1.0,
+            "drawdown_pct": -1.1888,
+            "kill_switch_state": "ACTIVE"
+          }
+        }
+      },
+      {
+        "date": "2026-12-01",
+        "market_holiday": false,
+        "regime": "UNKNOWN",
+        "nifty_tri_ret": -0.009839,
+        "vix_lag1": 16.16,
+        "missed_windows_count": 0,
+        "combined_initial_inr": 1100000.0,
+        "combined_equity_inr": 1096079.17,
+        "combined_day_pnl_inr": 3211.68,
+        "combined_cum_pnl_inr": -3920.83,
+        "combined_cost_inr": 257.81,
+        "strategies": {
+          "engine_1": {
+            "equity_inr": 500649.49,
+            "initial_capital_inr": 500000.0,
+            "start_equity_inr": 500000.0,
+            "day_pnl_inr": 649.49,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": 907.3,
+            "day_return": 0.0012989801999999909,
+            "cum_pnl_inr": 649.49,
+            "cum_return_pct": 0.1299,
+            "trades_count": 3,
+            "open_count": 3,
+            "closed_today_count": 0,
+            "turnover_inr": 117765.7,
+            "cost_inr": 257.81,
+            "gross_exposure": 0.237038,
+            "drawdown_pct": -0.0001,
+            "kill_switch_state": "ACTIVE"
+          },
+          "engine_2": {
+            "equity_inr": 595429.68,
+            "initial_capital_inr": 600000.0,
+            "start_equity_inr": 592867.49,
+            "day_pnl_inr": 2562.19,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": 2562.19,
+            "day_return": 0.004321693077231902,
+            "cum_pnl_inr": -4570.32,
+            "cum_return_pct": -0.7617,
+            "trades_count": 0,
+            "open_count": 3,
+            "closed_today_count": 0,
+            "turnover_inr": 0.0,
+            "cost_inr": 0.0,
+            "gross_exposure": 1.0,
+            "drawdown_pct": -0.7617,
+            "kill_switch_state": "ACTIVE"
+          }
+        }
+      },
+      {
+        "date": "2026-12-02",
+        "market_holiday": false,
+        "regime": "UNKNOWN",
+        "nifty_tri_ret": null,
+        "vix_lag1": 15.77,
+        "missed_windows_count": 0,
+        "combined_initial_inr": 2100000.0,
+        "combined_equity_inr": 2097955.64,
+        "combined_day_pnl_inr": 1876.47,
+        "combined_cum_pnl_inr": -2044.36,
+        "combined_cost_inr": 259.51,
+        "strategies": {
+          "engine_1": {
+            "equity_inr": 499943.69,
+            "initial_capital_inr": 500000.0,
+            "start_equity_inr": 500649.49,
+            "day_pnl_inr": -705.8,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": 201.5,
+            "day_return": -0.0014097600581914084,
+            "cum_pnl_inr": -56.31,
+            "cum_return_pct": -0.0113,
+            "trades_count": 0,
+            "open_count": 3,
+            "closed_today_count": 0,
+            "turnover_inr": 0.0,
+            "cost_inr": 0.0,
+            "gross_exposure": 0.235961,
+            "drawdown_pct": -0.1411,
+            "kill_switch_state": "ACTIVE"
+          },
+          "engine_7": {
+            "equity_inr": 499902.68,
+            "initial_capital_inr": 500000.0,
+            "start_equity_inr": 500000.0,
+            "day_pnl_inr": -97.32,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": 162.2,
+            "day_return": -0.00019463432968745473,
+            "cum_pnl_inr": -97.32,
+            "cum_return_pct": -0.0195,
+            "trades_count": 4,
+            "open_count": 4,
+            "closed_today_count": 0,
+            "turnover_inr": 118543.8,
+            "cost_inr": 259.51,
+            "gross_exposure": 0.237458,
+            "drawdown_pct": -0.0195,
+            "kill_switch_state": "ACTIVE"
+          },
+          "engine_6": {
+            "equity_inr": 500000.0,
+            "initial_capital_inr": 500000.0,
+            "start_equity_inr": 500000.0,
+            "day_pnl_inr": 0.0,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": 0.0,
+            "day_return": 0.0,
+            "cum_pnl_inr": 0.0,
+            "cum_return_pct": 0.0,
+            "trades_count": 0,
+            "open_count": 0,
+            "closed_today_count": 0,
+            "turnover_inr": 0.0,
+            "cost_inr": 0.0,
+            "gross_exposure": 0.0,
+            "drawdown_pct": 0.0,
+            "kill_switch_state": "ACTIVE"
+          },
+          "engine_2": {
+            "equity_inr": 598109.26,
+            "initial_capital_inr": 600000.0,
+            "start_equity_inr": 595429.68,
+            "day_pnl_inr": 2679.58,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": 5241.77,
+            "day_return": 0.004500250701666397,
+            "cum_pnl_inr": -1890.74,
+            "cum_return_pct": -0.3151,
+            "trades_count": 0,
+            "open_count": 3,
+            "closed_today_count": 0,
+            "turnover_inr": 0.0,
+            "cost_inr": 0.0,
+            "gross_exposure": 1.0,
+            "drawdown_pct": -0.5545,
+            "kill_switch_state": "ACTIVE"
+          }
+        }
+      },
+      {
+        "date": "2026-12-03",
+        "market_holiday": false,
+        "regime": "UNKNOWN",
+        "nifty_tri_ret": -0.000838,
+        "vix_lag1": 16.1,
+        "missed_windows_count": 0,
+        "combined_initial_inr": 2100000.0,
+        "combined_equity_inr": 2104416.86,
+        "combined_day_pnl_inr": 6461.22,
+        "combined_cum_pnl_inr": 4416.86,
+        "combined_cost_inr": 172.46,
+        "strategies": {
+          "engine_1": {
+            "equity_inr": 500870.67,
+            "initial_capital_inr": 500000.0,
+            "start_equity_inr": 499943.69,
+            "day_pnl_inr": 926.98,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": 1300.95,
+            "day_return": 0.0018541661998807682,
+            "cum_pnl_inr": 870.67,
+            "cum_return_pct": 0.1741,
+            "trades_count": 2,
+            "open_count": 5,
+            "closed_today_count": 0,
+            "turnover_inr": 78780.35,
+            "cost_inr": 172.46,
+            "gross_exposure": 0.395006,
+            "drawdown_pct": -0.0539,
+            "kill_switch_state": "ACTIVE"
+          },
+          "engine_7": {
+            "equity_inr": 500088.6,
+            "initial_capital_inr": 500000.0,
+            "start_equity_inr": 499902.68,
+            "day_pnl_inr": 185.92,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": 348.12,
+            "day_return": 0.00037191538752830237,
+            "cum_pnl_inr": 88.6,
+            "cum_return_pct": 0.0177,
+            "trades_count": 0,
+            "open_count": 4,
+            "closed_today_count": 0,
+            "turnover_inr": 0.0,
+            "cost_inr": 0.0,
+            "gross_exposure": 0.237742,
+            "drawdown_pct": 0.0,
+            "kill_switch_state": "ACTIVE"
+          },
+          "engine_6": {
+            "equity_inr": 500000.0,
+            "initial_capital_inr": 500000.0,
+            "start_equity_inr": 500000.0,
+            "day_pnl_inr": 0.0,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": 0.0,
+            "day_return": 0.0,
+            "cum_pnl_inr": 0.0,
+            "cum_return_pct": 0.0,
+            "trades_count": 0,
+            "open_count": 0,
+            "closed_today_count": 0,
+            "turnover_inr": 0.0,
+            "cost_inr": 0.0,
+            "gross_exposure": 0.0,
+            "drawdown_pct": 0.0,
+            "kill_switch_state": "ACTIVE"
+          },
+          "engine_2": {
+            "equity_inr": 603457.58,
+            "initial_capital_inr": 600000.0,
+            "start_equity_inr": 598109.26,
+            "day_pnl_inr": 5348.32,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": 10590.09,
+            "day_return": 0.008942038003119452,
+            "cum_pnl_inr": 3457.58,
+            "cum_return_pct": 0.5763,
+            "trades_count": 0,
+            "open_count": 3,
+            "closed_today_count": 0,
+            "turnover_inr": 0.0,
+            "cost_inr": 0.0,
+            "gross_exposure": 1.0,
+            "drawdown_pct": 0.0,
+            "kill_switch_state": "ACTIVE"
+          }
+        }
+      },
+      {
+        "date": "2026-12-04",
+        "market_holiday": false,
+        "regime": "RISK_ON",
+        "nifty_tri_ret": 0.001965,
+        "vix_lag1": 15.31,
+        "missed_windows_count": 0,
+        "combined_initial_inr": 2100000.0,
+        "combined_equity_inr": 2099850.34,
+        "combined_day_pnl_inr": -4566.52,
+        "combined_cum_pnl_inr": -149.66,
+        "combined_cost_inr": 85.87,
+        "strategies": {
+          "engine_1": {
+            "equity_inr": 500970.4,
+            "initial_capital_inr": 500000.0,
+            "start_equity_inr": 500870.67,
+            "day_pnl_inr": 99.73,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": 1486.55,
+            "day_return": 0.00019910708563303982,
+            "cum_pnl_inr": 970.4,
+            "cum_return_pct": 0.1941,
+            "trades_count": 1,
+            "open_count": 6,
+            "closed_today_count": 0,
+            "turnover_inr": 39225.6,
+            "cost_inr": 85.87,
+            "gross_exposure": 0.473597,
+            "drawdown_pct": -0.034,
+            "kill_switch_state": "ACTIVE"
+          },
+          "engine_7": {
+            "equity_inr": 500870.8,
+            "initial_capital_inr": 500000.0,
+            "start_equity_inr": 500088.6,
+            "day_pnl_inr": 782.2,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": 1130.32,
+            "day_return": 0.0015641228239841338,
+            "cum_pnl_inr": 870.8,
+            "cum_return_pct": 0.1742,
+            "trades_count": 0,
+            "open_count": 4,
+            "closed_today_count": 0,
+            "turnover_inr": 0.0,
+            "cost_inr": 0.0,
+            "gross_exposure": 0.238932,
+            "drawdown_pct": -0.0111,
+            "kill_switch_state": "ACTIVE"
+          },
+          "engine_6": {
+            "equity_inr": 500000.0,
+            "initial_capital_inr": 500000.0,
+            "start_equity_inr": 500000.0,
+            "day_pnl_inr": 0.0,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": 0.0,
+            "day_return": 0.0,
+            "cum_pnl_inr": 0.0,
+            "cum_return_pct": 0.0,
+            "trades_count": 0,
+            "open_count": 0,
+            "closed_today_count": 0,
+            "turnover_inr": 0.0,
+            "cost_inr": 0.0,
+            "gross_exposure": 0.0,
+            "drawdown_pct": 0.0,
+            "kill_switch_state": "ACTIVE"
+          },
+          "engine_2": {
+            "equity_inr": 598009.13,
+            "initial_capital_inr": 600000.0,
+            "start_equity_inr": 603457.58,
+            "day_pnl_inr": -5448.44,
+            "realized_pnl_inr": 0.0,
+            "unrealized_pnl_inr": 5141.65,
+            "day_return": -0.009028711776179718,
+            "cum_pnl_inr": -1990.87,
+            "cum_return_pct": -0.3318,
+            "trades_count": 0,
+            "open_count": 3,
+            "closed_today_count": 0,
+            "turnover_inr": 0.0,
+            "cost_inr": 0.0,
+            "gross_exposure": 1.0,
+            "drawdown_pct": -0.9029,
+            "kill_switch_state": "ACTIVE"
+          }
+        }
+      }
+    ]
+  },
+  "replay_audits": [],
+  "reconciliation_reports": [
+    {
+      "strategy_id": "engine_1",
+      "markdown": "# Stage 6 Cloud Open-Fill Execution Audit \u2014 `engine_1`\n\n- **Generated:** `2026-12-04 18:46:15 IST`\n- **Mode:** `CLOUD_OPEN_FILL_AUDIT`\n- **Status:** `CLOUD_AUDIT_OK`\n- **Canary Progress:** `5/20` sessions (25.0%) | fills `6/10` (60.0%) \u2192 **NOT_READY** (INSUFFICIENT_DAYS: 5/20; INSUFFICIENT_FILLS: 6/10)\n- **Audited Trade Dates:** `2026-12-01 .. 2026-12-04` (6/6 fills matched to NSE Bhavcopy `OpnPric`)\n- **Unsigned Dispersion (`|Fill - NSE Open|`):** median `38.53` bps | max `114.28` bps\n- **Signed Adverse Slippage:** notional-weighted `-19.23` bps | simple mean `-19.23` bps (net PnL vs NSE Open `Rs +463.45`)\n- **Session `2026-12-04`:** `1` fills | med `33.15` bps | wtd adverse `+33.15` bps (`Rs -129.60`)\n"
+    },
+    {
+      "strategy_id": "engine_7",
+      "markdown": "# Stage 6 Cloud Open-Fill Execution Audit \u2014 `engine_7`\n\n- **Generated:** `2026-12-04 18:46:17 IST`\n- **Mode:** `CLOUD_OPEN_FILL_AUDIT`\n- **Status:** `CLOUD_AUDIT_OK`\n- **Canary Progress:** `3/20` sessions (15.0%) | fills `4/10` (40.0%) \u2192 **NOT_READY** (INSUFFICIENT_DAYS: 3/20; INSUFFICIENT_FILLS: 4/10)\n- **Audited Trade Dates:** `2026-12-02 .. 2026-12-02` (4/4 fills matched to NSE Bhavcopy `OpnPric`)\n- **Unsigned Dispersion (`|Fill - NSE Open|`):** median `32.315` bps | max `196.71` bps\n- **Signed Adverse Slippage:** notional-weighted `-50.42` bps | simple mean `-47.35` bps (net PnL vs NSE Open `Rs +610.60`)\n"
+    },
+    {
+      "strategy_id": "engine_3",
+      "markdown": "# Stage 6 Cloud Open-Fill Execution Audit \u2014 `engine_3`\n\n- **Generated:** `2026-12-04 18:46:17 IST`\n- **Mode:** `CLOUD_OPEN_FILL_AUDIT`\n- **Status:** `CLOUD_AUDIT_OK`\n- **Canary Progress:** `0/20` sessions (0.0%) | fills `0/10` (0.0%) \u2192 **NOT_READY** (INSUFFICIENT_DAYS: 0/20; INSUFFICIENT_FILLS: 0/10)\n- **Note:** No recorded fills yet; cloud Bhavcopy open-fill audit active.\n"
+    },
+    {
+      "strategy_id": "engine_6",
+      "markdown": "# Stage 6 Cloud Open-Fill Execution Audit \u2014 `engine_6`\n\n- **Generated:** `2026-12-04 18:46:17 IST`\n- **Mode:** `CLOUD_OPEN_FILL_AUDIT`\n- **Status:** `CLOUD_AUDIT_OK`\n- **Canary Progress:** `3/20` sessions (15.0%) | fills `0/10` (0.0%) \u2192 **NOT_READY** (INSUFFICIENT_DAYS: 3/20; INSUFFICIENT_FILLS: 0/10)\n- **Note:** No recorded fills yet; cloud Bhavcopy open-fill audit active.\n"
+    },
+    {
+      "strategy_id": "engine_2",
+      "markdown": "# Stage 6 Shadow Reconciliation \u2014 `engine_2`\n\n- **Generated:** `2026-12-04 18:46:17 IST`\n- **Mode:** `CLOUD_EOD_N_A`\n- **Status:** `PENDING_LOCAL_SYNC`\n- **Canary Progress:** `5/20` sessions (25.0%) | fills `3/3` (100.0%) \u2192 **NOT_READY** (INSUFFICIENT_DAYS: 5/20; AUDIT_STATUS: PENDING_LOCAL_SYNC)\n- **Note:** Cloud NSE Bhavcopy open-fill audit not applicable to segment 'CORE'; awaiting local shadow reconcile.\n"
+    }
+  ],
+  "audit_md": "# Live Causal Paper Audit \u2014 `2026-12-04`\nGenerated: `2026-12-04 20:15:04 IST` | Market Holiday: `False`\n\n- **Combined Equity:** `Rs 2,099,850.34` | **Day Net PnL:** `Rs -4,566.52` (Day Costs: `Rs 85.87`)\n- **`engine_1` (CORE)**: Equity `Rs 500,970.40` | Day `Rs +99.73` | Open `6` / Closed `0` | Kill-Switch `ACTIVE`\n- **`engine_7` (CORE)**: Equity `Rs 500,870.80` | Day `Rs +782.20` | Open `4` / Closed `0` | Kill-Switch `ACTIVE`\n- **`engine_6` (CORE)**: Equity `Rs 500,000.00` | Day `Rs +0.00` | Open `0` / Closed `0` | Kill-Switch `ACTIVE`\n- **`engine_2` (CORE)**: Equity `Rs 598,009.13` | Day `Rs -5,448.44` | Open `3` / Closed `0` | Kill-Switch `ACTIVE`\n- **Evaluated Windows:** `engine_1:OPEN_0920, engine_7:OPEN_0920, engine_6:OPEN_0920, engine_1:EOD_1515, engine_7:EOD_1515, engine_6:EOD_1515, engine_1:EOD_CLOSE_1830, engine_7:EOD_CLOSE_1830, engine_6:EOD_CLOSE_1830, engine_2:EOD_CLOSE_1830, engine_2:US_OPEN_2015`\n- **Missed Windows:** `0`\n"
+}
